@@ -1,0 +1,5352 @@
+[
+    {
+        "name":  "DB 701",
+        "gloss":  "Matt",
+        "color":  "#B9BDC5"
+    },
+    {
+        "name":  "DB 701",
+        "gloss":  "Glänzend",
+        "color":  "#B9BDC5"
+    },
+    {
+        "name":  "DB 701",
+        "gloss":  "Glatt",
+        "color":  "#B9BDC5"
+    },
+    {
+        "name":  "DB 701",
+        "gloss":  "Feinstruktur",
+        "color":  "#B9BDC5"
+    },
+    {
+        "name":  "DB 701",
+        "gloss":  "S-Glänzend",
+        "color":  "#B9BDC5"
+    },
+    {
+        "name":  "DB 702",
+        "gloss":  "Matt",
+        "color":  "#908D8C"
+    },
+    {
+        "name":  "DB 702",
+        "gloss":  "Glatt",
+        "color":  "#908D8C"
+    },
+    {
+        "name":  "DB 702",
+        "gloss":  "Glänzend",
+        "color":  "#908D8C"
+    },
+    {
+        "name":  "DB 702",
+        "gloss":  "S-Glänzend",
+        "color":  "#908D8C"
+    },
+    {
+        "name":  "DB 702",
+        "gloss":  "Feinstruktur",
+        "color":  "#908D8C"
+    },
+    {
+        "name":  "DB 703",
+        "gloss":  "S-Glänzend",
+        "color":  "#45433F"
+    },
+    {
+        "name":  "DB 703",
+        "gloss":  "Feinstruktur",
+        "color":  "#45433F"
+    },
+    {
+        "name":  "DB 703",
+        "gloss":  "Matt",
+        "color":  "#45433F"
+    },
+    {
+        "name":  "DB 703",
+        "gloss":  "Glatt",
+        "color":  "#45433F"
+    },
+    {
+        "name":  "DB 703",
+        "gloss":  "Glänzend",
+        "color":  "#45433F"
+    },
+    {
+        "name":  "RAL 1000",
+        "gloss":  "Feinstruktur",
+        "color":  "#CBB98D"
+    },
+    {
+        "name":  "RAL 1000",
+        "gloss":  "S-Glänzend",
+        "color":  "#CBB98D"
+    },
+    {
+        "name":  "RAL 1000",
+        "gloss":  "Matt ",
+        "color":  "#CBB98D"
+    },
+    {
+        "name":  "RAL 1000",
+        "gloss":  "Glatt",
+        "color":  "#CBB98D"
+    },
+    {
+        "name":  "RAL 1000",
+        "gloss":  "Glänzend",
+        "color":  "#CBB98D"
+    },
+    {
+        "name":  "RAL 1001",
+        "gloss":  "Glänzend",
+        "color":  "#CCB089"
+    },
+    {
+        "name":  "RAL 1001",
+        "gloss":  "Matt",
+        "color":  "#CCB089"
+    },
+    {
+        "name":  "RAL 1001",
+        "gloss":  "S-Glänzend",
+        "color":  "#CCB089"
+    },
+    {
+        "name":  "RAL 1001",
+        "gloss":  "Glatt",
+        "color":  "#CCB089"
+    },
+    {
+        "name":  "RAL 1001",
+        "gloss":  "Feinstruktur",
+        "color":  "#CCB089"
+    },
+    {
+        "name":  "RAL 1002",
+        "gloss":  "Glatt",
+        "color":  "#CDA974"
+    },
+    {
+        "name":  "RAL 1002",
+        "gloss":  "Glänzend",
+        "color":  "#CDA974"
+    },
+    {
+        "name":  "RAL 1002",
+        "gloss":  "Matt",
+        "color":  "#CDA974"
+    },
+    {
+        "name":  "RAL 1002",
+        "gloss":  "Feinstruktur",
+        "color":  "#CDA974"
+    },
+    {
+        "name":  "RAL 1002",
+        "gloss":  "S-Glänzend",
+        "color":  "#CDA974"
+    },
+    {
+        "name":  "RAL 1003",
+        "gloss":  "Feinstruktur",
+        "color":  "#F4A82F"
+    },
+    {
+        "name":  "RAL 1003",
+        "gloss":  "S-Glänzend",
+        "color":  "#F4A82F"
+    },
+    {
+        "name":  "RAL 1003",
+        "gloss":  "Glatt",
+        "color":  "#F4A82F"
+    },
+    {
+        "name":  "RAL 1003",
+        "gloss":  "Glänzend",
+        "color":  "#F4A82F"
+    },
+    {
+        "name":  "RAL 1003",
+        "gloss":  "Matt",
+        "color":  "#F4A82F"
+    },
+    {
+        "name":  "RAL 1004",
+        "gloss":  "S-Glänzend",
+        "color":  "#DE9C1F"
+    },
+    {
+        "name":  "RAL 1004",
+        "gloss":  "Feinstruktur",
+        "color":  "#DE9C1F"
+    },
+    {
+        "name":  "RAL 1004",
+        "gloss":  "Glatt",
+        "color":  "#DE9C1F"
+    },
+    {
+        "name":  "RAL 1004",
+        "gloss":  "Glänzend",
+        "color":  "#DE9C1F"
+    },
+    {
+        "name":  "RAL 1004",
+        "gloss":  "Matt",
+        "color":  "#DE9C1F"
+    },
+    {
+        "name":  "RAL 1005",
+        "gloss":  "Matt",
+        "color":  "#C58C13"
+    },
+    {
+        "name":  "RAL 1005",
+        "gloss":  "Glänzend",
+        "color":  "#C58C13"
+    },
+    {
+        "name":  "RAL 1005",
+        "gloss":  "Feinstruktur",
+        "color":  "#C58C13"
+    },
+    {
+        "name":  "RAL 1005",
+        "gloss":  "S-Glänzend",
+        "color":  "#C58C13"
+    },
+    {
+        "name":  "RAL 1005",
+        "gloss":  "Glatt",
+        "color":  "#C58C13"
+    },
+    {
+        "name":  "RAL 1006",
+        "gloss":  "Feinstruktur",
+        "color":  "#DD8E1F"
+    },
+    {
+        "name":  "RAL 1006",
+        "gloss":  "Glänzend",
+        "color":  "#DD8E1F"
+    },
+    {
+        "name":  "RAL 1006",
+        "gloss":  "Glatt",
+        "color":  "#DD8E1F"
+    },
+    {
+        "name":  "RAL 1006",
+        "gloss":  "S-Glänzend",
+        "color":  "#DD8E1F"
+    },
+    {
+        "name":  "RAL 1006",
+        "gloss":  "Matt",
+        "color":  "#DD8E1F"
+    },
+    {
+        "name":  "RAL 1007",
+        "gloss":  "Glatt",
+        "color":  "#E18C18"
+    },
+    {
+        "name":  "RAL 1007",
+        "gloss":  "Matt",
+        "color":  "#E18C18"
+    },
+    {
+        "name":  "RAL 1007",
+        "gloss":  "Feinstruktur",
+        "color":  "#E18C18"
+    },
+    {
+        "name":  "RAL 1007",
+        "gloss":  "Glänzend",
+        "color":  "#E18C18"
+    },
+    {
+        "name":  "RAL 1007",
+        "gloss":  "S-Glänzend",
+        "color":  "#E18C18"
+    },
+    {
+        "name":  "RAL 1011",
+        "gloss":  "Feinstruktur",
+        "color":  "#A67C52"
+    },
+    {
+        "name":  "RAL 1011",
+        "gloss":  "Glänzend",
+        "color":  "#A67C52"
+    },
+    {
+        "name":  "RAL 1011",
+        "gloss":  "S-Glänzend",
+        "color":  "#A67C52"
+    },
+    {
+        "name":  "RAL 1011",
+        "gloss":  "Matt",
+        "color":  "#A67C52"
+    },
+    {
+        "name":  "RAL 1011",
+        "gloss":  "Glatt",
+        "color":  "#A67C52"
+    },
+    {
+        "name":  "RAL 1012",
+        "gloss":  "Feinstruktur",
+        "color":  "#DBAF44"
+    },
+    {
+        "name":  "RAL 1012",
+        "gloss":  "Matt",
+        "color":  "#DBAF44"
+    },
+    {
+        "name":  "RAL 1012",
+        "gloss":  "S-Glänzend",
+        "color":  "#DBAF44"
+    },
+    {
+        "name":  "RAL 1012",
+        "gloss":  "Glänzend",
+        "color":  "#DBAF44"
+    },
+    {
+        "name":  "RAL 1012",
+        "gloss":  "Glatt",
+        "color":  "#DBAF44"
+    },
+    {
+        "name":  "RAL 1013",
+        "gloss":  "Matt",
+        "color":  "#E8E0CE"
+    },
+    {
+        "name":  "RAL 1013",
+        "gloss":  "Glatt",
+        "color":  "#E8E0CE"
+    },
+    {
+        "name":  "RAL 1013",
+        "gloss":  "S-Glänzend",
+        "color":  "#E8E0CE"
+    },
+    {
+        "name":  "RAL 1013",
+        "gloss":  "Glänzend",
+        "color":  "#E8E0CE"
+    },
+    {
+        "name":  "RAL 1013",
+        "gloss":  "Feinstruktur",
+        "color":  "#E8E0CE"
+    },
+    {
+        "name":  "RAL 1014",
+        "gloss":  "S-Glänzend",
+        "color":  "#DDC8A3"
+    },
+    {
+        "name":  "RAL 1014",
+        "gloss":  "Glänzend",
+        "color":  "#DDC8A3"
+    },
+    {
+        "name":  "RAL 1014",
+        "gloss":  "Glatt",
+        "color":  "#DDC8A3"
+    },
+    {
+        "name":  "RAL 1014",
+        "gloss":  "Matt",
+        "color":  "#DDC8A3"
+    },
+    {
+        "name":  "RAL 1014",
+        "gloss":  "Feinstruktur",
+        "color":  "#DDC8A3"
+    },
+    {
+        "name":  "RAL 1015",
+        "gloss":  "S-Glänzend",
+        "color":  "#E9D8BD"
+    },
+    {
+        "name":  "RAL 1015",
+        "gloss":  "Matt",
+        "color":  "#E9D8BD"
+    },
+    {
+        "name":  "RAL 1015",
+        "gloss":  "Glatt",
+        "color":  "#E9D8BD"
+    },
+    {
+        "name":  "RAL 1015",
+        "gloss":  "Glänzend",
+        "color":  "#E9D8BD"
+    },
+    {
+        "name":  "RAL 1015",
+        "gloss":  "Feinstruktur",
+        "color":  "#E9D8BD"
+    },
+    {
+        "name":  "RAL 1016",
+        "gloss":  "S-Glänzend",
+        "color":  "#F8E257"
+    },
+    {
+        "name":  "RAL 1016",
+        "gloss":  "Glänzend",
+        "color":  "#F8E257"
+    },
+    {
+        "name":  "RAL 1016",
+        "gloss":  "Feinstruktur",
+        "color":  "#F8E257"
+    },
+    {
+        "name":  "RAL 1016",
+        "gloss":  "Glatt",
+        "color":  "#F8E257"
+    },
+    {
+        "name":  "RAL 1016",
+        "gloss":  "Matt",
+        "color":  "#F8E257"
+    },
+    {
+        "name":  "RAL 1017",
+        "gloss":  "Glatt",
+        "color":  "#F1AD5F"
+    },
+    {
+        "name":  "RAL 1017",
+        "gloss":  "S-Glänzend",
+        "color":  "#F1AD5F"
+    },
+    {
+        "name":  "RAL 1017",
+        "gloss":  "Feinstruktur",
+        "color":  "#F1AD5F"
+    },
+    {
+        "name":  "RAL 1017",
+        "gloss":  "Matt",
+        "color":  "#F1AD5F"
+    },
+    {
+        "name":  "RAL 1017",
+        "gloss":  "Glänzend",
+        "color":  "#F1AD5F"
+    },
+    {
+        "name":  "RAL 1018",
+        "gloss":  "Feinstruktur",
+        "color":  "#F9CE52"
+    },
+    {
+        "name":  "RAL 1018",
+        "gloss":  "Glatt",
+        "color":  "#F9CE52"
+    },
+    {
+        "name":  "RAL 1018",
+        "gloss":  "Matt",
+        "color":  "#F9CE52"
+    },
+    {
+        "name":  "RAL 1018",
+        "gloss":  "S-Glänzend",
+        "color":  "#F9CE52"
+    },
+    {
+        "name":  "RAL 1018",
+        "gloss":  "Glänzend",
+        "color":  "#F9CE52"
+    },
+    {
+        "name":  "RAL 1019",
+        "gloss":  "Feinstruktur",
+        "color":  "#9E8D7B"
+    },
+    {
+        "name":  "RAL 1019",
+        "gloss":  "Glatt",
+        "color":  "#9E8D7B"
+    },
+    {
+        "name":  "RAL 1019",
+        "gloss":  "Matt",
+        "color":  "#9E8D7B"
+    },
+    {
+        "name":  "RAL 1019",
+        "gloss":  "Glänzend",
+        "color":  "#9E8D7B"
+    },
+    {
+        "name":  "RAL 1019",
+        "gloss":  "S-Glänzend",
+        "color":  "#9E8D7B"
+    },
+    {
+        "name":  "RAL 1020",
+        "gloss":  "Glänzend",
+        "color":  "#988962"
+    },
+    {
+        "name":  "RAL 1020",
+        "gloss":  "Matt",
+        "color":  "#988962"
+    },
+    {
+        "name":  "RAL 1020",
+        "gloss":  "Glatt",
+        "color":  "#988962"
+    },
+    {
+        "name":  "RAL 1020",
+        "gloss":  "S-Glänzend",
+        "color":  "#988962"
+    },
+    {
+        "name":  "RAL 1020",
+        "gloss":  "Feinstruktur",
+        "color":  "#988962"
+    },
+    {
+        "name":  "RAL 1021",
+        "gloss":  "S-Glänzend",
+        "color":  "#F5B70F"
+    },
+    {
+        "name":  "RAL 1021",
+        "gloss":  "Glänzend",
+        "color":  "#F5B70F"
+    },
+    {
+        "name":  "RAL 1021",
+        "gloss":  "Feinstruktur",
+        "color":  "#F5B70F"
+    },
+    {
+        "name":  "RAL 1021",
+        "gloss":  "Matt",
+        "color":  "#F5B70F"
+    },
+    {
+        "name":  "RAL 1021",
+        "gloss":  "Glatt",
+        "color":  "#F5B70F"
+    },
+    {
+        "name":  "RAL 1023",
+        "gloss":  "Matt",
+        "color":  "#F5B70F"
+    },
+    {
+        "name":  "RAL 1023",
+        "gloss":  "Feinstruktur",
+        "color":  "#F5B70F"
+    },
+    {
+        "name":  "RAL 1023",
+        "gloss":  "Glänzend",
+        "color":  "#F5B70F"
+    },
+    {
+        "name":  "RAL 1023",
+        "gloss":  "Glatt",
+        "color":  "#F5B70F"
+    },
+    {
+        "name":  "RAL 1023",
+        "gloss":  "S-Glänzend",
+        "color":  "#F5B70F"
+    },
+    {
+        "name":  "RAL 1024",
+        "gloss":  "Feinstruktur",
+        "color":  "#B58D53"
+    },
+    {
+        "name":  "RAL 1024",
+        "gloss":  "Glatt",
+        "color":  "#B58D53"
+    },
+    {
+        "name":  "RAL 1024",
+        "gloss":  "Glänzend",
+        "color":  "#B58D53"
+    },
+    {
+        "name":  "RAL 1024",
+        "gloss":  "Matt",
+        "color":  "#B58D53"
+    },
+    {
+        "name":  "RAL 1024",
+        "gloss":  "S-Glänzend",
+        "color":  "#B58D53"
+    },
+    {
+        "name":  "RAL 1026",
+        "gloss":  "Matt",
+        "color":  "#FEFF56"
+    },
+    {
+        "name":  "RAL 1026",
+        "gloss":  "S-Glänzend",
+        "color":  "#FEFF56"
+    },
+    {
+        "name":  "RAL 1026",
+        "gloss":  "Glatt",
+        "color":  "#FEFF56"
+    },
+    {
+        "name":  "RAL 1026",
+        "gloss":  "Feinstruktur",
+        "color":  "#FEFF56"
+    },
+    {
+        "name":  "RAL 1026",
+        "gloss":  "Glänzend",
+        "color":  "#FEFF56"
+    },
+    {
+        "name":  "RAL 1027",
+        "gloss":  "Matt",
+        "color":  "#9F7922"
+    },
+    {
+        "name":  "RAL 1027",
+        "gloss":  "Feinstruktur",
+        "color":  "#9F7922"
+    },
+    {
+        "name":  "RAL 1027",
+        "gloss":  "S-Glänzend",
+        "color":  "#9F7922"
+    },
+    {
+        "name":  "RAL 1027",
+        "gloss":  "Glatt",
+        "color":  "#9F7922"
+    },
+    {
+        "name":  "RAL 1027",
+        "gloss":  "Glänzend",
+        "color":  "#9F7922"
+    },
+    {
+        "name":  "RAL 1028",
+        "gloss":  "Glänzend",
+        "color":  "#FD9D0B"
+    },
+    {
+        "name":  "RAL 1028",
+        "gloss":  "S-Glänzend",
+        "color":  "#FD9D0B"
+    },
+    {
+        "name":  "RAL 1028",
+        "gloss":  "Feinstruktur",
+        "color":  "#FD9D0B"
+    },
+    {
+        "name":  "RAL 1028",
+        "gloss":  "Glatt",
+        "color":  "#FD9D0B"
+    },
+    {
+        "name":  "RAL 1028",
+        "gloss":  "Matt",
+        "color":  "#FD9D0B"
+    },
+    {
+        "name":  "RAL 1032 ",
+        "gloss":  "Feinstruktur",
+        "color":  "#DDA02B"
+    },
+    {
+        "name":  "RAL 1032 ",
+        "gloss":  "Glatt",
+        "color":  "#DDA02B"
+    },
+    {
+        "name":  "RAL 1032 ",
+        "gloss":  "S-Glänzend",
+        "color":  "#DDA02B"
+    },
+    {
+        "name":  "RAL 1032 ",
+        "gloss":  "Matt",
+        "color":  "#DDA02B"
+    },
+    {
+        "name":  "RAL 1032 ",
+        "gloss":  "Glänzend",
+        "color":  "#DDA02B"
+    },
+    {
+        "name":  "RAL 1033",
+        "gloss":  "S-Glänzend",
+        "color":  "#F39B3A"
+    },
+    {
+        "name":  "RAL 1033",
+        "gloss":  "Glatt",
+        "color":  "#F39B3A"
+    },
+    {
+        "name":  "RAL 1033",
+        "gloss":  "Feinstruktur",
+        "color":  "#F39B3A"
+    },
+    {
+        "name":  "RAL 1033",
+        "gloss":  "Glänzend",
+        "color":  "#F39B3A"
+    },
+    {
+        "name":  "RAL 1033",
+        "gloss":  "Matt",
+        "color":  "#F39B3A"
+    },
+    {
+        "name":  "RAL 1034",
+        "gloss":  "Glatt",
+        "color":  "#E69F60"
+    },
+    {
+        "name":  "RAL 1034",
+        "gloss":  "Feinstruktur",
+        "color":  "#E69F60"
+    },
+    {
+        "name":  "RAL 1034",
+        "gloss":  "Glänzend",
+        "color":  "#E69F60"
+    },
+    {
+        "name":  "RAL 1034",
+        "gloss":  "Matt",
+        "color":  "#E69F60"
+    },
+    {
+        "name":  "RAL 1034",
+        "gloss":  "S-Glänzend",
+        "color":  "#E69F60"
+    },
+    {
+        "name":  "RAL 1035",
+        "gloss":  "Glänzend",
+        "color":  "#83836F"
+    },
+    {
+        "name":  "RAL 1035",
+        "gloss":  "Glatt",
+        "color":  "#83836F"
+    },
+    {
+        "name":  "RAL 1035",
+        "gloss":  "Feinstruktur",
+        "color":  "#83836F"
+    },
+    {
+        "name":  "RAL 1035",
+        "gloss":  "Matt",
+        "color":  "#83836F"
+    },
+    {
+        "name":  "RAL 1035",
+        "gloss":  "S-Glänzend",
+        "color":  "#83836F"
+    },
+    {
+        "name":  "RAL 1036",
+        "gloss":  "S-Glänzend",
+        "color":  "#A07E40"
+    },
+    {
+        "name":  "RAL 1036",
+        "gloss":  "Matt",
+        "color":  "#A07E40"
+    },
+    {
+        "name":  "RAL 1036",
+        "gloss":  "Glänzend",
+        "color":  "#A07E40"
+    },
+    {
+        "name":  "RAL 1036",
+        "gloss":  "Glatt",
+        "color":  "#A07E40"
+    },
+    {
+        "name":  "RAL 1036",
+        "gloss":  "Feinstruktur",
+        "color":  "#A07E40"
+    },
+    {
+        "name":  "RAL 1037",
+        "gloss":  "Matt",
+        "color":  "#EE8B01"
+    },
+    {
+        "name":  "RAL 1037",
+        "gloss":  "Glatt",
+        "color":  "#EE8B01"
+    },
+    {
+        "name":  "RAL 1037",
+        "gloss":  "S-Glänzend",
+        "color":  "#EE8B01"
+    },
+    {
+        "name":  "RAL 1037",
+        "gloss":  "Glänzend",
+        "color":  "#EE8B01"
+    },
+    {
+        "name":  "RAL 1037",
+        "gloss":  "Feinstruktur",
+        "color":  "#EE8B01"
+    },
+    {
+        "name":  "RAL 2000",
+        "gloss":  "Glatt",
+        "color":  "#CD6F21"
+    },
+    {
+        "name":  "RAL 2000",
+        "gloss":  "Matt",
+        "color":  "#CD6F21"
+    },
+    {
+        "name":  "RAL 2000",
+        "gloss":  "S-Glänzend",
+        "color":  "#CD6F21"
+    },
+    {
+        "name":  "RAL 2000",
+        "gloss":  "Glänzend",
+        "color":  "#CD6F21"
+    },
+    {
+        "name":  "RAL 2000",
+        "gloss":  "Feinstruktur",
+        "color":  "#CD6F21"
+    },
+    {
+        "name":  "RAL 2001",
+        "gloss":  "Matt",
+        "color":  "#AB4D2E"
+    },
+    {
+        "name":  "RAL 2001",
+        "gloss":  "Glatt",
+        "color":  "#AB4D2E"
+    },
+    {
+        "name":  "RAL 2001",
+        "gloss":  "Glänzend",
+        "color":  "#AB4D2E"
+    },
+    {
+        "name":  "RAL 2001",
+        "gloss":  "S-Glänzend",
+        "color":  "#AB4D2E"
+    },
+    {
+        "name":  "RAL 2001",
+        "gloss":  "Feinstruktur",
+        "color":  "#AB4D2E"
+    },
+    {
+        "name":  "RAL 2002",
+        "gloss":  "Matt",
+        "color":  "#AC3C28"
+    },
+    {
+        "name":  "RAL 2002",
+        "gloss":  "S-Glänzend",
+        "color":  "#AC3C28"
+    },
+    {
+        "name":  "RAL 2002",
+        "gloss":  "Feinstruktur",
+        "color":  "#AC3C28"
+    },
+    {
+        "name":  "RAL 2002",
+        "gloss":  "Glatt",
+        "color":  "#AC3C28"
+    },
+    {
+        "name":  "RAL 2002",
+        "gloss":  "Glänzend",
+        "color":  "#AC3C28"
+    },
+    {
+        "name":  "RAL 2003",
+        "gloss":  "Feinstruktur",
+        "color":  "#EA7C3C"
+    },
+    {
+        "name":  "RAL 2003",
+        "gloss":  "Glänzend",
+        "color":  "#EA7C3C"
+    },
+    {
+        "name":  "RAL 2003",
+        "gloss":  "S-Glänzend",
+        "color":  "#EA7C3C"
+    },
+    {
+        "name":  "RAL 2003",
+        "gloss":  "Matt",
+        "color":  "#EA7C3C"
+    },
+    {
+        "name":  "RAL 2003",
+        "gloss":  "Glatt",
+        "color":  "#EA7C3C"
+    },
+    {
+        "name":  "RAL 2004",
+        "gloss":  "Glänzend",
+        "color":  "#D4551A"
+    },
+    {
+        "name":  "RAL 2004",
+        "gloss":  "Feinstruktur",
+        "color":  "#D4551A"
+    },
+    {
+        "name":  "RAL 2004",
+        "gloss":  "Glatt",
+        "color":  "#D4551A"
+    },
+    {
+        "name":  "RAL 2004",
+        "gloss":  "Matt",
+        "color":  "#D4551A"
+    },
+    {
+        "name":  "RAL 2004",
+        "gloss":  "S-Glänzend",
+        "color":  "#D4551A"
+    },
+    {
+        "name":  "RAL 2005",
+        "gloss":  "Glänzend",
+        "color":  "#FD4B28"
+    },
+    {
+        "name":  "RAL 2005",
+        "gloss":  "Feinstruktur",
+        "color":  "#FD4B28"
+    },
+    {
+        "name":  "RAL 2005",
+        "gloss":  "Glatt",
+        "color":  "#FD4B28"
+    },
+    {
+        "name":  "RAL 2005",
+        "gloss":  "S-Glänzend",
+        "color":  "#FD4B28"
+    },
+    {
+        "name":  "RAL 2005",
+        "gloss":  "Matt",
+        "color":  "#FD4B28"
+    },
+    {
+        "name":  "RAL 2007",
+        "gloss":  "Matt",
+        "color":  "#FF9042"
+    },
+    {
+        "name":  "RAL 2007",
+        "gloss":  "Feinstruktur",
+        "color":  "#FF9042"
+    },
+    {
+        "name":  "RAL 2007",
+        "gloss":  "Glänzend",
+        "color":  "#FF9042"
+    },
+    {
+        "name":  "RAL 2007",
+        "gloss":  "S-Glänzend",
+        "color":  "#FF9042"
+    },
+    {
+        "name":  "RAL 2007",
+        "gloss":  "Glatt",
+        "color":  "#FF9042"
+    },
+    {
+        "name":  "RAL 2008",
+        "gloss":  "S-Glänzend",
+        "color":  "#E16D32"
+    },
+    {
+        "name":  "RAL 2008",
+        "gloss":  "Matt",
+        "color":  "#E16D32"
+    },
+    {
+        "name":  "RAL 2008",
+        "gloss":  "Glänzend",
+        "color":  "#E16D32"
+    },
+    {
+        "name":  "RAL 2008",
+        "gloss":  "Feinstruktur",
+        "color":  "#E16D32"
+    },
+    {
+        "name":  "RAL 2008",
+        "gloss":  "Glatt",
+        "color":  "#E16D32"
+    },
+    {
+        "name":  "RAL 2009",
+        "gloss":  "Matt",
+        "color":  "#CB5118"
+    },
+    {
+        "name":  "RAL 2009",
+        "gloss":  "Feinstruktur",
+        "color":  "#CB5118"
+    },
+    {
+        "name":  "RAL 2009",
+        "gloss":  "Glänzend",
+        "color":  "#CB5118"
+    },
+    {
+        "name":  "RAL 2009",
+        "gloss":  "Glatt",
+        "color":  "#CB5118"
+    },
+    {
+        "name":  "RAL 2009",
+        "gloss":  "S-Glänzend",
+        "color":  "#CB5118"
+    },
+    {
+        "name":  "RAL 2010",
+        "gloss":  "Glänzend",
+        "color":  "#C05D34"
+    },
+    {
+        "name":  "RAL 2010",
+        "gloss":  "Matt",
+        "color":  "#C05D34"
+    },
+    {
+        "name":  "RAL 2010",
+        "gloss":  "Feinstruktur",
+        "color":  "#C05D34"
+    },
+    {
+        "name":  "RAL 2010",
+        "gloss":  "S-Glänzend",
+        "color":  "#C05D34"
+    },
+    {
+        "name":  "RAL 2010",
+        "gloss":  "Glatt",
+        "color":  "#C05D34"
+    },
+    {
+        "name":  "RAL 2011",
+        "gloss":  "S-Glänzend",
+        "color":  "#D97231"
+    },
+    {
+        "name":  "RAL 2011",
+        "gloss":  "Glänzend",
+        "color":  "#D97231"
+    },
+    {
+        "name":  "RAL 2011",
+        "gloss":  "Glatt",
+        "color":  "#D97231"
+    },
+    {
+        "name":  "RAL 2011",
+        "gloss":  "Feinstruktur",
+        "color":  "#D97231"
+    },
+    {
+        "name":  "RAL 2011",
+        "gloss":  "Matt",
+        "color":  "#D97231"
+    },
+    {
+        "name":  "RAL 2012",
+        "gloss":  "Matt",
+        "color":  "#C9654F"
+    },
+    {
+        "name":  "RAL 2012",
+        "gloss":  "Glatt",
+        "color":  "#C9654F"
+    },
+    {
+        "name":  "RAL 2012",
+        "gloss":  "S-Glänzend",
+        "color":  "#C9654F"
+    },
+    {
+        "name":  "RAL 2012",
+        "gloss":  "Glänzend",
+        "color":  "#C9654F"
+    },
+    {
+        "name":  "RAL 2012",
+        "gloss":  "Feinstruktur",
+        "color":  "#C9654F"
+    },
+    {
+        "name":  "RAL 2013",
+        "gloss":  "Glänzend",
+        "color":  "#923E25"
+    },
+    {
+        "name":  "RAL 2013",
+        "gloss":  "Matt",
+        "color":  "#923E25"
+    },
+    {
+        "name":  "RAL 2013",
+        "gloss":  "S-Glänzend",
+        "color":  "#923E25"
+    },
+    {
+        "name":  "RAL 2013",
+        "gloss":  "Glatt",
+        "color":  "#923E25"
+    },
+    {
+        "name":  "RAL 2013",
+        "gloss":  "Feinstruktur",
+        "color":  "#923E25"
+    },
+    {
+        "name":  "RAL 3000",
+        "gloss":  "Glänzend",
+        "color":  "#922C22"
+    },
+    {
+        "name":  "RAL 3000",
+        "gloss":  "Glatt",
+        "color":  "#922C22"
+    },
+    {
+        "name":  "RAL 3000",
+        "gloss":  "S-Glänzend",
+        "color":  "#922C22"
+    },
+    {
+        "name":  "RAL 3000",
+        "gloss":  "Feinstruktur",
+        "color":  "#922C22"
+    },
+    {
+        "name":  "RAL 3000",
+        "gloss":  "Matt",
+        "color":  "#922C22"
+    },
+    {
+        "name":  "RAL 3001",
+        "gloss":  "Glatt",
+        "color":  "#8A2B27"
+    },
+    {
+        "name":  "RAL 3001",
+        "gloss":  "Glänzend",
+        "color":  "#8A2B27"
+    },
+    {
+        "name":  "RAL 3001",
+        "gloss":  "Feinstruktur",
+        "color":  "#8A2B27"
+    },
+    {
+        "name":  "RAL 3001",
+        "gloss":  "S-Glänzend",
+        "color":  "#8A2B27"
+    },
+    {
+        "name":  "RAL 3001",
+        "gloss":  "Matt",
+        "color":  "#8A2B27"
+    },
+    {
+        "name":  "RAL 3002",
+        "gloss":  "S-Glänzend",
+        "color":  "#8A2B27"
+    },
+    {
+        "name":  "RAL 3002",
+        "gloss":  "Glatt",
+        "color":  "#8A2B27"
+    },
+    {
+        "name":  "RAL 3002",
+        "gloss":  "Glänzend",
+        "color":  "#8A2B27"
+    },
+    {
+        "name":  "RAL 3002",
+        "gloss":  "Matt",
+        "color":  "#8A2B27"
+    },
+    {
+        "name":  "RAL 3002",
+        "gloss":  "Feinstruktur",
+        "color":  "#8A2B27"
+    },
+    {
+        "name":  "RAL 3003",
+        "gloss":  "S-Glänzend",
+        "color":  "#721D1B"
+    },
+    {
+        "name":  "RAL 3003",
+        "gloss":  "Glänzend",
+        "color":  "#721D1B"
+    },
+    {
+        "name":  "RAL 3003",
+        "gloss":  "Feinstruktur",
+        "color":  "#721D1B"
+    },
+    {
+        "name":  "RAL 3003",
+        "gloss":  "Glatt",
+        "color":  "#721D1B"
+    },
+    {
+        "name":  "RAL 3003",
+        "gloss":  "Matt",
+        "color":  "#721D1B"
+    },
+    {
+        "name":  "RAL 3004",
+        "gloss":  "Glatt",
+        "color":  "#5D2224"
+    },
+    {
+        "name":  "RAL 3004",
+        "gloss":  "Glänzend",
+        "color":  "#5D2224"
+    },
+    {
+        "name":  "RAL 3004",
+        "gloss":  "Feinstruktur",
+        "color":  "#5D2224"
+    },
+    {
+        "name":  "RAL 3004",
+        "gloss":  "Matt",
+        "color":  "#5D2224"
+    },
+    {
+        "name":  "RAL 3004",
+        "gloss":  "S-Glänzend",
+        "color":  "#5D2224"
+    },
+    {
+        "name":  "RAL 3005",
+        "gloss":  "Matt",
+        "color":  "#4D2326"
+    },
+    {
+        "name":  "RAL 3005",
+        "gloss":  "Feinstruktur",
+        "color":  "#4D2326"
+    },
+    {
+        "name":  "RAL 3005",
+        "gloss":  "S-Glänzend",
+        "color":  "#4D2326"
+    },
+    {
+        "name":  "RAL 3005",
+        "gloss":  "Glänzend",
+        "color":  "#4D2326"
+    },
+    {
+        "name":  "RAL 3005",
+        "gloss":  "Glatt",
+        "color":  "#4D2326"
+    },
+    {
+        "name":  "RAL 3007",
+        "gloss":  "S-Glänzend",
+        "color":  "#321F20"
+    },
+    {
+        "name":  "RAL 3007",
+        "gloss":  "Matt",
+        "color":  "#321F20"
+    },
+    {
+        "name":  "RAL 3007",
+        "gloss":  "Glänzend",
+        "color":  "#321F20"
+    },
+    {
+        "name":  "RAL 3007",
+        "gloss":  "Glatt",
+        "color":  "#321F20"
+    },
+    {
+        "name":  "RAL 3007",
+        "gloss":  "Feinstruktur",
+        "color":  "#321F20"
+    },
+    {
+        "name":  "RAL 3009",
+        "gloss":  "S-Glänzend",
+        "color":  "#5C2F28"
+    },
+    {
+        "name":  "RAL 3009",
+        "gloss":  "Matt",
+        "color":  "#5C2F28"
+    },
+    {
+        "name":  "RAL 3009",
+        "gloss":  "Glänzend",
+        "color":  "#5C2F28"
+    },
+    {
+        "name":  "RAL 3009",
+        "gloss":  "Feinstruktur",
+        "color":  "#5C2F28"
+    },
+    {
+        "name":  "RAL 3009",
+        "gloss":  "Glatt",
+        "color":  "#5C2F28"
+    },
+    {
+        "name":  "RAL 3011",
+        "gloss":  "Matt",
+        "color":  "#682827"
+    },
+    {
+        "name":  "RAL 3011",
+        "gloss":  "Glatt",
+        "color":  "#682827"
+    },
+    {
+        "name":  "RAL 3011",
+        "gloss":  "Feinstruktur",
+        "color":  "#682827"
+    },
+    {
+        "name":  "RAL 3011",
+        "gloss":  "Glänzend",
+        "color":  "#682827"
+    },
+    {
+        "name":  "RAL 3011",
+        "gloss":  "S-Glänzend",
+        "color":  "#682827"
+    },
+    {
+        "name":  "RAL 3012",
+        "gloss":  "Glänzend",
+        "color":  "#BE8672"
+    },
+    {
+        "name":  "RAL 3012",
+        "gloss":  "Feinstruktur",
+        "color":  "#BE8672"
+    },
+    {
+        "name":  "RAL 3012",
+        "gloss":  "S-Glänzend",
+        "color":  "#BE8672"
+    },
+    {
+        "name":  "RAL 3012",
+        "gloss":  "Glatt",
+        "color":  "#BE8672"
+    },
+    {
+        "name":  "RAL 3012",
+        "gloss":  "Matt",
+        "color":  "#BE8672"
+    },
+    {
+        "name":  "RAL 3013",
+        "gloss":  "Matt",
+        "color":  "#842D22"
+    },
+    {
+        "name":  "RAL 3013",
+        "gloss":  "Feinstruktur",
+        "color":  "#842D22"
+    },
+    {
+        "name":  "RAL 3013",
+        "gloss":  "Glatt",
+        "color":  "#842D22"
+    },
+    {
+        "name":  "RAL 3013",
+        "gloss":  "Glänzend",
+        "color":  "#842D22"
+    },
+    {
+        "name":  "RAL 3013",
+        "gloss":  "S-Glänzend",
+        "color":  "#842D22"
+    },
+    {
+        "name":  "RAL 3014",
+        "gloss":  "Feinstruktur",
+        "color":  "#BE7174"
+    },
+    {
+        "name":  "RAL 3014",
+        "gloss":  "S-Glänzend",
+        "color":  "#BE7174"
+    },
+    {
+        "name":  "RAL 3014",
+        "gloss":  "Glänzend",
+        "color":  "#BE7174"
+    },
+    {
+        "name":  "RAL 3014",
+        "gloss":  "Glatt",
+        "color":  "#BE7174"
+    },
+    {
+        "name":  "RAL 3014",
+        "gloss":  "Matt",
+        "color":  "#BE7174"
+    },
+    {
+        "name":  "RAL 3015",
+        "gloss":  "S-Glänzend",
+        "color":  "#D2A2A9"
+    },
+    {
+        "name":  "RAL 3015",
+        "gloss":  "Glänzend",
+        "color":  "#D2A2A9"
+    },
+    {
+        "name":  "RAL 3015",
+        "gloss":  "Feinstruktur",
+        "color":  "#D2A2A9"
+    },
+    {
+        "name":  "RAL 3015",
+        "gloss":  "Glatt",
+        "color":  "#D2A2A9"
+    },
+    {
+        "name":  "RAL 3015",
+        "gloss":  "Matt",
+        "color":  "#D2A2A9"
+    },
+    {
+        "name":  "RAL 3016",
+        "gloss":  "Glänzend",
+        "color":  "#953E31"
+    },
+    {
+        "name":  "RAL 3016",
+        "gloss":  "Matt",
+        "color":  "#953E31"
+    },
+    {
+        "name":  "RAL 3016",
+        "gloss":  "Glatt",
+        "color":  "#953E31"
+    },
+    {
+        "name":  "RAL 3016",
+        "gloss":  "Feinstruktur",
+        "color":  "#953E31"
+    },
+    {
+        "name":  "RAL 3016",
+        "gloss":  "S-Glänzend",
+        "color":  "#953E31"
+    },
+    {
+        "name":  "RAL 3017",
+        "gloss":  "S-Glänzend",
+        "color":  "#BA545A"
+    },
+    {
+        "name":  "RAL 3017",
+        "gloss":  "Matt",
+        "color":  "#BA545A"
+    },
+    {
+        "name":  "RAL 3017",
+        "gloss":  "Glänzend",
+        "color":  "#BA545A"
+    },
+    {
+        "name":  "RAL 3017",
+        "gloss":  "Feinstruktur",
+        "color":  "#BA545A"
+    },
+    {
+        "name":  "RAL 3017",
+        "gloss":  "Glatt",
+        "color":  "#BA545A"
+    },
+    {
+        "name":  "RAL 3018",
+        "gloss":  "Glatt",
+        "color":  "#B94B51"
+    },
+    {
+        "name":  "RAL 3018",
+        "gloss":  "Feinstruktur",
+        "color":  "#B94B51"
+    },
+    {
+        "name":  "RAL 3018",
+        "gloss":  "Matt",
+        "color":  "#B94B51"
+    },
+    {
+        "name":  "RAL 3018",
+        "gloss":  "Glänzend",
+        "color":  "#B94B51"
+    },
+    {
+        "name":  "RAL 3018",
+        "gloss":  "S-Glänzend",
+        "color":  "#B94B51"
+    },
+    {
+        "name":  "RAL 3020",
+        "gloss":  "S-Glänzend",
+        "color":  "#A62B1E"
+    },
+    {
+        "name":  "RAL 3020",
+        "gloss":  "Glatt",
+        "color":  "#A62B1E"
+    },
+    {
+        "name":  "RAL 3020",
+        "gloss":  "Feinstruktur",
+        "color":  "#A62B1E"
+    },
+    {
+        "name":  "RAL 3020",
+        "gloss":  "Glänzend",
+        "color":  "#A62B1E"
+    },
+    {
+        "name":  "RAL 3020",
+        "gloss":  "Matt",
+        "color":  "#A62B1E"
+    },
+    {
+        "name":  "RAL 3022",
+        "gloss":  "Glänzend",
+        "color":  "#C26857"
+    },
+    {
+        "name":  "RAL 3022",
+        "gloss":  "Feinstruktur",
+        "color":  "#C26857"
+    },
+    {
+        "name":  "RAL 3022",
+        "gloss":  "Glatt",
+        "color":  "#C26857"
+    },
+    {
+        "name":  "RAL 3022",
+        "gloss":  "Matt",
+        "color":  "#C26857"
+    },
+    {
+        "name":  "RAL 3022",
+        "gloss":  "S-Glänzend",
+        "color":  "#C26857"
+    },
+    {
+        "name":  "RAL 3024",
+        "gloss":  "Feinstruktur",
+        "color":  "#FD4230"
+    },
+    {
+        "name":  "RAL 3024",
+        "gloss":  "Glatt",
+        "color":  "#FD4230"
+    },
+    {
+        "name":  "RAL 3024",
+        "gloss":  "S-Glänzend",
+        "color":  "#FD4230"
+    },
+    {
+        "name":  "RAL 3024",
+        "gloss":  "Glänzend",
+        "color":  "#FD4230"
+    },
+    {
+        "name":  "RAL 3024",
+        "gloss":  "Matt",
+        "color":  "#FD4230"
+    },
+    {
+        "name":  "RAL 3026",
+        "gloss":  "Matt",
+        "color":  "#FB4527"
+    },
+    {
+        "name":  "RAL 3026",
+        "gloss":  "Glänzend",
+        "color":  "#FB4527"
+    },
+    {
+        "name":  "RAL 3026",
+        "gloss":  "Glatt",
+        "color":  "#FB4527"
+    },
+    {
+        "name":  "RAL 3026",
+        "gloss":  "Feinstruktur",
+        "color":  "#FB4527"
+    },
+    {
+        "name":  "RAL 3026",
+        "gloss":  "S-Glänzend",
+        "color":  "#FB4527"
+    },
+    {
+        "name":  "RAL 3027",
+        "gloss":  "Feinstruktur",
+        "color":  "#9B333E"
+    },
+    {
+        "name":  "RAL 3027",
+        "gloss":  "Glänzend",
+        "color":  "#9B333E"
+    },
+    {
+        "name":  "RAL 3027",
+        "gloss":  "Matt",
+        "color":  "#9B333E"
+    },
+    {
+        "name":  "RAL 3027",
+        "gloss":  "S-Glänzend",
+        "color":  "#9B333E"
+    },
+    {
+        "name":  "RAL 3027",
+        "gloss":  "Glatt",
+        "color":  "#9B333E"
+    },
+    {
+        "name":  "RAL 3031",
+        "gloss":  "S-Glänzend",
+        "color":  "#953838"
+    },
+    {
+        "name":  "RAL 3031",
+        "gloss":  "Glatt",
+        "color":  "#953838"
+    },
+    {
+        "name":  "RAL 3031",
+        "gloss":  "Matt",
+        "color":  "#953838"
+    },
+    {
+        "name":  "RAL 3031",
+        "gloss":  "Feinstruktur",
+        "color":  "#953838"
+    },
+    {
+        "name":  "RAL 3031",
+        "gloss":  "Glänzend",
+        "color":  "#953838"
+    },
+    {
+        "name":  "RAL 3032",
+        "gloss":  "Glatt",
+        "color":  "#781215"
+    },
+    {
+        "name":  "RAL 3032",
+        "gloss":  "S-Glänzend",
+        "color":  "#781215"
+    },
+    {
+        "name":  "RAL 3032",
+        "gloss":  "Glänzend",
+        "color":  "#781215"
+    },
+    {
+        "name":  "RAL 3032",
+        "gloss":  "Matt",
+        "color":  "#781215"
+    },
+    {
+        "name":  "RAL 3032",
+        "gloss":  "Feinstruktur",
+        "color":  "#781215"
+    },
+    {
+        "name":  "RAL 3033",
+        "gloss":  "Feinstruktur",
+        "color":  "#BC4D3E"
+    },
+    {
+        "name":  "RAL 3033",
+        "gloss":  "Glatt",
+        "color":  "#BC4D3E"
+    },
+    {
+        "name":  "RAL 3033",
+        "gloss":  "Glänzend",
+        "color":  "#BC4D3E"
+    },
+    {
+        "name":  "RAL 3033",
+        "gloss":  "Matt",
+        "color":  "#BC4D3E"
+    },
+    {
+        "name":  "RAL 3033",
+        "gloss":  "S-Glänzend",
+        "color":  "#BC4D3E"
+    },
+    {
+        "name":  "RAL 4001",
+        "gloss":  "Matt",
+        "color":  "#775C7B"
+    },
+    {
+        "name":  "RAL 4001",
+        "gloss":  "Glänzend",
+        "color":  "#775C7B"
+    },
+    {
+        "name":  "RAL 4001",
+        "gloss":  "Glatt",
+        "color":  "#775C7B"
+    },
+    {
+        "name":  "RAL 4001",
+        "gloss":  "Feinstruktur",
+        "color":  "#775C7B"
+    },
+    {
+        "name":  "RAL 4001",
+        "gloss":  "S-Glänzend",
+        "color":  "#775C7B"
+    },
+    {
+        "name":  "RAL 4002",
+        "gloss":  "Feinstruktur",
+        "color":  "#793A46"
+    },
+    {
+        "name":  "RAL 4002",
+        "gloss":  "Glatt",
+        "color":  "#793A46"
+    },
+    {
+        "name":  "RAL 4002",
+        "gloss":  "Glänzend",
+        "color":  "#793A46"
+    },
+    {
+        "name":  "RAL 4002",
+        "gloss":  "S-Glänzend",
+        "color":  "#793A46"
+    },
+    {
+        "name":  "RAL 4002",
+        "gloss":  "Matt",
+        "color":  "#793A46"
+    },
+    {
+        "name":  "RAL 4003",
+        "gloss":  "Glatt",
+        "color":  "#B66086"
+    },
+    {
+        "name":  "RAL 4003",
+        "gloss":  "S-Glänzend",
+        "color":  "#B66086"
+    },
+    {
+        "name":  "RAL 4003",
+        "gloss":  "Glänzend",
+        "color":  "#B66086"
+    },
+    {
+        "name":  "RAL 4003",
+        "gloss":  "Matt",
+        "color":  "#B66086"
+    },
+    {
+        "name":  "RAL 4003",
+        "gloss":  "Feinstruktur",
+        "color":  "#B66086"
+    },
+    {
+        "name":  "RAL 4004",
+        "gloss":  "Glänzend",
+        "color":  "#531E2F"
+    },
+    {
+        "name":  "RAL 4004",
+        "gloss":  "S-Glänzend",
+        "color":  "#531E2F"
+    },
+    {
+        "name":  "RAL 4004",
+        "gloss":  "Matt",
+        "color":  "#531E2F"
+    },
+    {
+        "name":  "RAL 4004",
+        "gloss":  "Feinstruktur",
+        "color":  "#531E2F"
+    },
+    {
+        "name":  "RAL 4004",
+        "gloss":  "Glatt",
+        "color":  "#531E2F"
+    },
+    {
+        "name":  "RAL 4005",
+        "gloss":  "S-Glänzend",
+        "color":  "#716490"
+    },
+    {
+        "name":  "RAL 4005",
+        "gloss":  "Matt",
+        "color":  "#716490"
+    },
+    {
+        "name":  "RAL 4005",
+        "gloss":  "Glatt",
+        "color":  "#716490"
+    },
+    {
+        "name":  "RAL 4005",
+        "gloss":  "Glänzend",
+        "color":  "#716490"
+    },
+    {
+        "name":  "RAL 4005",
+        "gloss":  "Feinstruktur",
+        "color":  "#716490"
+    },
+    {
+        "name":  "RAL 4006",
+        "gloss":  "Feinstruktur",
+        "color":  "#813A6B"
+    },
+    {
+        "name":  "RAL 4006",
+        "gloss":  "S-Glänzend",
+        "color":  "#813A6B"
+    },
+    {
+        "name":  "RAL 4006",
+        "gloss":  "Matt",
+        "color":  "#813A6B"
+    },
+    {
+        "name":  "RAL 4006",
+        "gloss":  "Glatt",
+        "color":  "#813A6B"
+    },
+    {
+        "name":  "RAL 4006",
+        "gloss":  "Glänzend",
+        "color":  "#813A6B"
+    },
+    {
+        "name":  "RAL 4007",
+        "gloss":  "Matt",
+        "color":  "#3A2132"
+    },
+    {
+        "name":  "RAL 4007",
+        "gloss":  "S-Glänzend",
+        "color":  "#3A2132"
+    },
+    {
+        "name":  "RAL 4007",
+        "gloss":  "Glänzend",
+        "color":  "#3A2132"
+    },
+    {
+        "name":  "RAL 4007",
+        "gloss":  "Feinstruktur",
+        "color":  "#3A2132"
+    },
+    {
+        "name":  "RAL 4007",
+        "gloss":  "Glatt",
+        "color":  "#3A2132"
+    },
+    {
+        "name":  "RAL 4008",
+        "gloss":  "Matt",
+        "color":  "#754876"
+    },
+    {
+        "name":  "RAL 4008",
+        "gloss":  "S-Glänzend",
+        "color":  "#754876"
+    },
+    {
+        "name":  "RAL 4008",
+        "gloss":  "Glatt",
+        "color":  "#754876"
+    },
+    {
+        "name":  "RAL 4008",
+        "gloss":  "Glänzend",
+        "color":  "#754876"
+    },
+    {
+        "name":  "RAL 4008",
+        "gloss":  "Feinstruktur",
+        "color":  "#754876"
+    },
+    {
+        "name":  "RAL 4009",
+        "gloss":  "S-Glänzend",
+        "color":  "#95818C"
+    },
+    {
+        "name":  "RAL 4009",
+        "gloss":  "Matt",
+        "color":  "#95818C"
+    },
+    {
+        "name":  "RAL 4009",
+        "gloss":  "Glatt",
+        "color":  "#95818C"
+    },
+    {
+        "name":  "RAL 4009",
+        "gloss":  "Glänzend",
+        "color":  "#95818C"
+    },
+    {
+        "name":  "RAL 4009",
+        "gloss":  "Feinstruktur",
+        "color":  "#95818C"
+    },
+    {
+        "name":  "RAL 4010",
+        "gloss":  "Glänzend",
+        "color":  "#A63A68"
+    },
+    {
+        "name":  "RAL 4010",
+        "gloss":  "Feinstruktur",
+        "color":  "#A63A68"
+    },
+    {
+        "name":  "RAL 4010",
+        "gloss":  "S-Glänzend",
+        "color":  "#A63A68"
+    },
+    {
+        "name":  "RAL 4010",
+        "gloss":  "Matt",
+        "color":  "#A63A68"
+    },
+    {
+        "name":  "RAL 4010",
+        "gloss":  "Glatt",
+        "color":  "#A63A68"
+    },
+    {
+        "name":  "RAL 4011",
+        "gloss":  "S-Glänzend",
+        "color":  "#685181"
+    },
+    {
+        "name":  "RAL 4011",
+        "gloss":  "Glatt",
+        "color":  "#685181"
+    },
+    {
+        "name":  "RAL 4011",
+        "gloss":  "Feinstruktur",
+        "color":  "#685181"
+    },
+    {
+        "name":  "RAL 4011",
+        "gloss":  "Glänzend",
+        "color":  "#685181"
+    },
+    {
+        "name":  "RAL 4011",
+        "gloss":  "Matt",
+        "color":  "#685181"
+    },
+    {
+        "name":  "RAL 4012",
+        "gloss":  "Glatt",
+        "color":  "#88829A"
+    },
+    {
+        "name":  "RAL 4012",
+        "gloss":  "S-Glänzend",
+        "color":  "#88829A"
+    },
+    {
+        "name":  "RAL 4012",
+        "gloss":  "Glänzend",
+        "color":  "#88829A"
+    },
+    {
+        "name":  "RAL 4012",
+        "gloss":  "Feinstruktur",
+        "color":  "#88829A"
+    },
+    {
+        "name":  "RAL 4012",
+        "gloss":  "Matt",
+        "color":  "#88829A"
+    },
+    {
+        "name":  "RAL 5000",
+        "gloss":  "Matt",
+        "color":  "#2E4864"
+    },
+    {
+        "name":  "RAL 5000",
+        "gloss":  "S-Glänzend",
+        "color":  "#2E4864"
+    },
+    {
+        "name":  "RAL 5000",
+        "gloss":  "Feinstruktur",
+        "color":  "#2E4864"
+    },
+    {
+        "name":  "RAL 5000",
+        "gloss":  "Glänzend",
+        "color":  "#2E4864"
+    },
+    {
+        "name":  "RAL 5000",
+        "gloss":  "Glatt",
+        "color":  "#2E4864"
+    },
+    {
+        "name":  "RAL 5001",
+        "gloss":  "Matt",
+        "color":  "#144157"
+    },
+    {
+        "name":  "RAL 5001",
+        "gloss":  "Glänzend",
+        "color":  "#144157"
+    },
+    {
+        "name":  "RAL 5001",
+        "gloss":  "Glatt",
+        "color":  "#144157"
+    },
+    {
+        "name":  "RAL 5001",
+        "gloss":  "S-Glänzend",
+        "color":  "#144157"
+    },
+    {
+        "name":  "RAL 5001",
+        "gloss":  "Feinstruktur",
+        "color":  "#144157"
+    },
+    {
+        "name":  "RAL 5002",
+        "gloss":  "S-Glänzend",
+        "color":  "#1B366E"
+    },
+    {
+        "name":  "RAL 5002",
+        "gloss":  "Glatt",
+        "color":  "#1B366E"
+    },
+    {
+        "name":  "RAL 5002",
+        "gloss":  "Matt",
+        "color":  "#1B366E"
+    },
+    {
+        "name":  "RAL 5002",
+        "gloss":  "Glänzend",
+        "color":  "#1B366E"
+    },
+    {
+        "name":  "RAL 5002",
+        "gloss":  "Feinstruktur",
+        "color":  "#1B366E"
+    },
+    {
+        "name":  "RAL 5003",
+        "gloss":  "Feinstruktur",
+        "color":  "#152D46"
+    },
+    {
+        "name":  "RAL 5003",
+        "gloss":  "Matt",
+        "color":  "#152D46"
+    },
+    {
+        "name":  "RAL 5003",
+        "gloss":  "Glatt",
+        "color":  "#152D46"
+    },
+    {
+        "name":  "RAL 5003",
+        "gloss":  "S-Glänzend",
+        "color":  "#152D46"
+    },
+    {
+        "name":  "RAL 5003",
+        "gloss":  "Glänzend",
+        "color":  "#152D46"
+    },
+    {
+        "name":  "RAL 5004",
+        "gloss":  "Feinstruktur",
+        "color":  "#0F131A"
+    },
+    {
+        "name":  "RAL 5004",
+        "gloss":  "Glänzend",
+        "color":  "#0F131A"
+    },
+    {
+        "name":  "RAL 5004",
+        "gloss":  "S-Glänzend",
+        "color":  "#0F131A"
+    },
+    {
+        "name":  "RAL 5004",
+        "gloss":  "Matt",
+        "color":  "#0F131A"
+    },
+    {
+        "name":  "RAL 5004",
+        "gloss":  "Glatt",
+        "color":  "#0F131A"
+    },
+    {
+        "name":  "RAL 5005",
+        "gloss":  "Matt",
+        "color":  "#0A4A77"
+    },
+    {
+        "name":  "RAL 5005",
+        "gloss":  "Glänzend",
+        "color":  "#0A4A77"
+    },
+    {
+        "name":  "RAL 5005",
+        "gloss":  "Glatt",
+        "color":  "#0A4A77"
+    },
+    {
+        "name":  "RAL 5005",
+        "gloss":  "S-Glänzend",
+        "color":  "#0A4A77"
+    },
+    {
+        "name":  "RAL 5005",
+        "gloss":  "Feinstruktur",
+        "color":  "#0A4A77"
+    },
+    {
+        "name":  "RAL 5007",
+        "gloss":  "S-Glänzend",
+        "color":  "#3E6583"
+    },
+    {
+        "name":  "RAL 5007",
+        "gloss":  "Glänzend",
+        "color":  "#3E6583"
+    },
+    {
+        "name":  "RAL 5007",
+        "gloss":  "Glatt",
+        "color":  "#3E6583"
+    },
+    {
+        "name":  "RAL 5007",
+        "gloss":  "Matt",
+        "color":  "#3E6583"
+    },
+    {
+        "name":  "RAL 5007",
+        "gloss":  "Feinstruktur",
+        "color":  "#3E6583"
+    },
+    {
+        "name":  "RAL 5008",
+        "gloss":  "S-Glänzend",
+        "color":  "#28343D"
+    },
+    {
+        "name":  "RAL 5008",
+        "gloss":  "Feinstruktur",
+        "color":  "#28343D"
+    },
+    {
+        "name":  "RAL 5008",
+        "gloss":  "Glänzend",
+        "color":  "#28343D"
+    },
+    {
+        "name":  "RAL 5008",
+        "gloss":  "Glatt",
+        "color":  "#28343D"
+    },
+    {
+        "name":  "RAL 5008",
+        "gloss":  "Matt",
+        "color":  "#28343D"
+    },
+    {
+        "name":  "RAL 5009",
+        "gloss":  "Glatt",
+        "color":  "#24536A"
+    },
+    {
+        "name":  "RAL 5009",
+        "gloss":  "Matt",
+        "color":  "#24536A"
+    },
+    {
+        "name":  "RAL 5009",
+        "gloss":  "Feinstruktur",
+        "color":  "#24536A"
+    },
+    {
+        "name":  "RAL 5009",
+        "gloss":  "S-Glänzend",
+        "color":  "#24536A"
+    },
+    {
+        "name":  "RAL 5009",
+        "gloss":  "Glänzend",
+        "color":  "#24536A"
+    },
+    {
+        "name":  "RAL 5010",
+        "gloss":  "Glänzend",
+        "color":  "#06416A"
+    },
+    {
+        "name":  "RAL 5010",
+        "gloss":  "Matt",
+        "color":  "#06416A"
+    },
+    {
+        "name":  "RAL 5010",
+        "gloss":  "Feinstruktur",
+        "color":  "#06416A"
+    },
+    {
+        "name":  "RAL 5010",
+        "gloss":  "S-Glänzend",
+        "color":  "#06416A"
+    },
+    {
+        "name":  "RAL 5010",
+        "gloss":  "Glatt",
+        "color":  "#06416A"
+    },
+    {
+        "name":  "RAL 5011",
+        "gloss":  "Glatt",
+        "color":  "#182532"
+    },
+    {
+        "name":  "RAL 5011",
+        "gloss":  "Glänzend",
+        "color":  "#182532"
+    },
+    {
+        "name":  "RAL 5011",
+        "gloss":  "Matt",
+        "color":  "#182532"
+    },
+    {
+        "name":  "RAL 5011",
+        "gloss":  "S-Glänzend",
+        "color":  "#182532"
+    },
+    {
+        "name":  "RAL 5011",
+        "gloss":  "Feinstruktur",
+        "color":  "#182532"
+    },
+    {
+        "name":  "RAL 5012",
+        "gloss":  "Matt",
+        "color":  "#3182AC"
+    },
+    {
+        "name":  "RAL 5012",
+        "gloss":  "Glänzend",
+        "color":  "#3182AC"
+    },
+    {
+        "name":  "RAL 5012",
+        "gloss":  "Feinstruktur",
+        "color":  "#3182AC"
+    },
+    {
+        "name":  "RAL 5012",
+        "gloss":  "Glatt",
+        "color":  "#3182AC"
+    },
+    {
+        "name":  "RAL 5012",
+        "gloss":  "S-Glänzend",
+        "color":  "#3182AC"
+    },
+    {
+        "name":  "RAL 5013",
+        "gloss":  "Glänzend",
+        "color":  "#152742"
+    },
+    {
+        "name":  "RAL 5013",
+        "gloss":  "S-Glänzend",
+        "color":  "#152742"
+    },
+    {
+        "name":  "RAL 5013",
+        "gloss":  "Matt",
+        "color":  "#152742"
+    },
+    {
+        "name":  "RAL 5013",
+        "gloss":  "Glatt",
+        "color":  "#152742"
+    },
+    {
+        "name":  "RAL 5013",
+        "gloss":  "Feinstruktur",
+        "color":  "#152742"
+    },
+    {
+        "name":  "RAL 5014",
+        "gloss":  "Feinstruktur",
+        "color":  "#60768E"
+    },
+    {
+        "name":  "RAL 5014",
+        "gloss":  "Glänzend",
+        "color":  "#60768E"
+    },
+    {
+        "name":  "RAL 5014",
+        "gloss":  "Matt",
+        "color":  "#60768E"
+    },
+    {
+        "name":  "RAL 5014",
+        "gloss":  "S-Glänzend",
+        "color":  "#60768E"
+    },
+    {
+        "name":  "RAL 5014",
+        "gloss":  "Glatt",
+        "color":  "#60768E"
+    },
+    {
+        "name":  "RAL 5015",
+        "gloss":  "S-Glänzend",
+        "color":  "#1D76A4"
+    },
+    {
+        "name":  "RAL 5015",
+        "gloss":  "Glänzend",
+        "color":  "#1D76A4"
+    },
+    {
+        "name":  "RAL 5015",
+        "gloss":  "Matt",
+        "color":  "#1D76A4"
+    },
+    {
+        "name":  "RAL 5015",
+        "gloss":  "Feinstruktur",
+        "color":  "#1D76A4"
+    },
+    {
+        "name":  "RAL 5015",
+        "gloss":  "Glatt",
+        "color":  "#1D76A4"
+    },
+    {
+        "name":  "RAL 5017",
+        "gloss":  "Matt",
+        "color":  "#07527C"
+    },
+    {
+        "name":  "RAL 5017",
+        "gloss":  "S-Glänzend",
+        "color":  "#07527C"
+    },
+    {
+        "name":  "RAL 5017",
+        "gloss":  "Glatt",
+        "color":  "#07527C"
+    },
+    {
+        "name":  "RAL 5017",
+        "gloss":  "Glänzend",
+        "color":  "#07527C"
+    },
+    {
+        "name":  "RAL 5017",
+        "gloss":  "Feinstruktur",
+        "color":  "#07527C"
+    },
+    {
+        "name":  "RAL 5018",
+        "gloss":  "Glänzend",
+        "color":  "#308384"
+    },
+    {
+        "name":  "RAL 5018",
+        "gloss":  "Matt",
+        "color":  "#308384"
+    },
+    {
+        "name":  "RAL 5018",
+        "gloss":  "Glatt",
+        "color":  "#308384"
+    },
+    {
+        "name":  "RAL 5018",
+        "gloss":  "S-Glänzend",
+        "color":  "#308384"
+    },
+    {
+        "name":  "RAL 5018",
+        "gloss":  "Feinstruktur",
+        "color":  "#308384"
+    },
+    {
+        "name":  "RAL 5019",
+        "gloss":  "Glänzend",
+        "color":  "#0C5175"
+    },
+    {
+        "name":  "RAL 5019",
+        "gloss":  "Feinstruktur",
+        "color":  "#0C5175"
+    },
+    {
+        "name":  "RAL 5019",
+        "gloss":  "Matt",
+        "color":  "#0C5175"
+    },
+    {
+        "name":  "RAL 5019",
+        "gloss":  "S-Glänzend",
+        "color":  "#0C5175"
+    },
+    {
+        "name":  "RAL 5019",
+        "gloss":  "Glatt",
+        "color":  "#0C5175"
+    },
+    {
+        "name":  "RAL 5020",
+        "gloss":  "Glatt",
+        "color":  "#06323A"
+    },
+    {
+        "name":  "RAL 5020",
+        "gloss":  "Glänzend",
+        "color":  "#06323A"
+    },
+    {
+        "name":  "RAL 5020",
+        "gloss":  "Matt",
+        "color":  "#06323A"
+    },
+    {
+        "name":  "RAL 5020",
+        "gloss":  "S-Glänzend",
+        "color":  "#06323A"
+    },
+    {
+        "name":  "RAL 5020",
+        "gloss":  "Feinstruktur",
+        "color":  "#06323A"
+    },
+    {
+        "name":  "RAL 5021",
+        "gloss":  "Feinstruktur",
+        "color":  "#0E6D6F"
+    },
+    {
+        "name":  "RAL 5021",
+        "gloss":  "Glatt",
+        "color":  "#0E6D6F"
+    },
+    {
+        "name":  "RAL 5021",
+        "gloss":  "Glänzend",
+        "color":  "#0E6D6F"
+    },
+    {
+        "name":  "RAL 5021",
+        "gloss":  "S-Glänzend",
+        "color":  "#0E6D6F"
+    },
+    {
+        "name":  "RAL 5021",
+        "gloss":  "Matt",
+        "color":  "#0E6D6F"
+    },
+    {
+        "name":  "RAL 5022",
+        "gloss":  "Matt",
+        "color":  "#21294D"
+    },
+    {
+        "name":  "RAL 5022",
+        "gloss":  "Feinstruktur",
+        "color":  "#21294D"
+    },
+    {
+        "name":  "RAL 5022",
+        "gloss":  "Glatt",
+        "color":  "#21294D"
+    },
+    {
+        "name":  "RAL 5022",
+        "gloss":  "Glänzend",
+        "color":  "#21294D"
+    },
+    {
+        "name":  "RAL 5022",
+        "gloss":  "S-Glänzend",
+        "color":  "#21294D"
+    },
+    {
+        "name":  "RAL 5023",
+        "gloss":  "Matt",
+        "color":  "#466685"
+    },
+    {
+        "name":  "RAL 5023",
+        "gloss":  "S-Glänzend",
+        "color":  "#466685"
+    },
+    {
+        "name":  "RAL 5023",
+        "gloss":  "Glänzend",
+        "color":  "#466685"
+    },
+    {
+        "name":  "RAL 5023",
+        "gloss":  "Feinstruktur",
+        "color":  "#466685"
+    },
+    {
+        "name":  "RAL 5023",
+        "gloss":  "Glatt",
+        "color":  "#466685"
+    },
+    {
+        "name":  "RAL 5024",
+        "gloss":  "Glatt",
+        "color":  "#6790A7"
+    },
+    {
+        "name":  "RAL 5024",
+        "gloss":  "Feinstruktur",
+        "color":  "#6790A7"
+    },
+    {
+        "name":  "RAL 5024",
+        "gloss":  "Glänzend",
+        "color":  "#6790A7"
+    },
+    {
+        "name":  "RAL 5024",
+        "gloss":  "Matt",
+        "color":  "#6790A7"
+    },
+    {
+        "name":  "RAL 5024",
+        "gloss":  "S-Glänzend",
+        "color":  "#6790A7"
+    },
+    {
+        "name":  "RAL 5025",
+        "gloss":  "Glänzend",
+        "color":  "#285D72"
+    },
+    {
+        "name":  "RAL 5025",
+        "gloss":  "Glatt",
+        "color":  "#285D72"
+    },
+    {
+        "name":  "RAL 5025",
+        "gloss":  "Matt",
+        "color":  "#285D72"
+    },
+    {
+        "name":  "RAL 5025",
+        "gloss":  "Feinstruktur",
+        "color":  "#285D72"
+    },
+    {
+        "name":  "RAL 5025",
+        "gloss":  "S-Glänzend",
+        "color":  "#285D72"
+    },
+    {
+        "name":  "RAL 5026",
+        "gloss":  "Glatt",
+        "color":  "#093287"
+    },
+    {
+        "name":  "RAL 5026",
+        "gloss":  "Glänzend",
+        "color":  "#093287"
+    },
+    {
+        "name":  "RAL 5026",
+        "gloss":  "Matt",
+        "color":  "#093287"
+    },
+    {
+        "name":  "RAL 5026",
+        "gloss":  "S-Glänzend",
+        "color":  "#093287"
+    },
+    {
+        "name":  "RAL 5026",
+        "gloss":  "Feinstruktur",
+        "color":  "#093287"
+    },
+    {
+        "name":  "RAL 6000",
+        "gloss":  "Glänzend",
+        "color":  "#446E5D"
+    },
+    {
+        "name":  "RAL 6000",
+        "gloss":  "Glatt",
+        "color":  "#446E5D"
+    },
+    {
+        "name":  "RAL 6000",
+        "gloss":  "Feinstruktur",
+        "color":  "#446E5D"
+    },
+    {
+        "name":  "RAL 6000",
+        "gloss":  "S-Glänzend",
+        "color":  "#446E5D"
+    },
+    {
+        "name":  "RAL 6000",
+        "gloss":  "Matt",
+        "color":  "#446E5D"
+    },
+    {
+        "name":  "RAL 6001",
+        "gloss":  "Matt",
+        "color":  "#3B613A"
+    },
+    {
+        "name":  "RAL 6001",
+        "gloss":  "Glänzend",
+        "color":  "#3B613A"
+    },
+    {
+        "name":  "RAL 6001",
+        "gloss":  "S-Glänzend",
+        "color":  "#3B613A"
+    },
+    {
+        "name":  "RAL 6001",
+        "gloss":  "Feinstruktur",
+        "color":  "#3B613A"
+    },
+    {
+        "name":  "RAL 6001",
+        "gloss":  "Glatt",
+        "color":  "#3B613A"
+    },
+    {
+        "name":  "RAL 6002",
+        "gloss":  "Matt",
+        "color":  "#2C4E26"
+    },
+    {
+        "name":  "RAL 6002",
+        "gloss":  "Glänzend",
+        "color":  "#2C4E26"
+    },
+    {
+        "name":  "RAL 6002",
+        "gloss":  "Feinstruktur",
+        "color":  "#2C4E26"
+    },
+    {
+        "name":  "RAL 6002",
+        "gloss":  "Glatt",
+        "color":  "#2C4E26"
+    },
+    {
+        "name":  "RAL 6002",
+        "gloss":  "S-Glänzend",
+        "color":  "#2C4E26"
+    },
+    {
+        "name":  "RAL 6003",
+        "gloss":  "Feinstruktur",
+        "color":  "#484A37"
+    },
+    {
+        "name":  "RAL 6003",
+        "gloss":  "S-Glänzend",
+        "color":  "#484A37"
+    },
+    {
+        "name":  "RAL 6003",
+        "gloss":  "Glänzend",
+        "color":  "#484A37"
+    },
+    {
+        "name":  "RAL 6003",
+        "gloss":  "Glatt",
+        "color":  "#484A37"
+    },
+    {
+        "name":  "RAL 6003",
+        "gloss":  "Matt",
+        "color":  "#484A37"
+    },
+    {
+        "name":  "RAL 6004",
+        "gloss":  "Feinstruktur",
+        "color":  "#153A39"
+    },
+    {
+        "name":  "RAL 6004",
+        "gloss":  "Glatt",
+        "color":  "#153A39"
+    },
+    {
+        "name":  "RAL 6004",
+        "gloss":  "Matt",
+        "color":  "#153A39"
+    },
+    {
+        "name":  "RAL 6004",
+        "gloss":  "S-Glänzend",
+        "color":  "#153A39"
+    },
+    {
+        "name":  "RAL 6004",
+        "gloss":  "Glänzend",
+        "color":  "#153A39"
+    },
+    {
+        "name":  "RAL 6005",
+        "gloss":  "Feinstruktur",
+        "color":  "#113629"
+    },
+    {
+        "name":  "RAL 6005",
+        "gloss":  "Glänzend",
+        "color":  "#113629"
+    },
+    {
+        "name":  "RAL 6005",
+        "gloss":  "S-Glänzend",
+        "color":  "#113629"
+    },
+    {
+        "name":  "RAL 6005",
+        "gloss":  "Matt",
+        "color":  "#113629"
+    },
+    {
+        "name":  "RAL 6005",
+        "gloss":  "Glatt",
+        "color":  "#113629"
+    },
+    {
+        "name":  "RAL 6006",
+        "gloss":  "Matt",
+        "color":  "#2F3028"
+    },
+    {
+        "name":  "RAL 6006",
+        "gloss":  "S-Glänzend",
+        "color":  "#2F3028"
+    },
+    {
+        "name":  "RAL 6006",
+        "gloss":  "Feinstruktur",
+        "color":  "#2F3028"
+    },
+    {
+        "name":  "RAL 6006",
+        "gloss":  "Glatt",
+        "color":  "#2F3028"
+    },
+    {
+        "name":  "RAL 6006",
+        "gloss":  "Glänzend",
+        "color":  "#2F3028"
+    },
+    {
+        "name":  "RAL 6007",
+        "gloss":  "Glatt",
+        "color":  "#22281C"
+    },
+    {
+        "name":  "RAL 6007",
+        "gloss":  "Feinstruktur",
+        "color":  "#22281C"
+    },
+    {
+        "name":  "RAL 6007",
+        "gloss":  "Glänzend",
+        "color":  "#22281C"
+    },
+    {
+        "name":  "RAL 6007",
+        "gloss":  "S-Glänzend",
+        "color":  "#22281C"
+    },
+    {
+        "name":  "RAL 6007",
+        "gloss":  "Matt",
+        "color":  "#22281C"
+    },
+    {
+        "name":  "RAL 6008",
+        "gloss":  "Glatt",
+        "color":  "#211D10"
+    },
+    {
+        "name":  "RAL 6008",
+        "gloss":  "S-Glänzend",
+        "color":  "#211D10"
+    },
+    {
+        "name":  "RAL 6008",
+        "gloss":  "Feinstruktur",
+        "color":  "#211D10"
+    },
+    {
+        "name":  "RAL 6008",
+        "gloss":  "Glänzend",
+        "color":  "#211D10"
+    },
+    {
+        "name":  "RAL 6008",
+        "gloss":  "Matt",
+        "color":  "#211D10"
+    },
+    {
+        "name":  "RAL 6009",
+        "gloss":  "Feinstruktur",
+        "color":  "#232D27"
+    },
+    {
+        "name":  "RAL 6009",
+        "gloss":  "Glänzend",
+        "color":  "#232D27"
+    },
+    {
+        "name":  "RAL 6009",
+        "gloss":  "S-Glänzend",
+        "color":  "#232D27"
+    },
+    {
+        "name":  "RAL 6009",
+        "gloss":  "Glatt",
+        "color":  "#232D27"
+    },
+    {
+        "name":  "RAL 6009",
+        "gloss":  "Matt",
+        "color":  "#232D27"
+    },
+    {
+        "name":  "RAL 6010",
+        "gloss":  "Matt",
+        "color":  "#476334"
+    },
+    {
+        "name":  "RAL 6010",
+        "gloss":  "Feinstruktur",
+        "color":  "#476334"
+    },
+    {
+        "name":  "RAL 6010",
+        "gloss":  "Glatt",
+        "color":  "#476334"
+    },
+    {
+        "name":  "RAL 6010",
+        "gloss":  "S-Glänzend",
+        "color":  "#476334"
+    },
+    {
+        "name":  "RAL 6010",
+        "gloss":  "Glänzend",
+        "color":  "#476334"
+    },
+    {
+        "name":  "RAL 6011",
+        "gloss":  "S-Glänzend",
+        "color":  "#687558"
+    },
+    {
+        "name":  "RAL 6011",
+        "gloss":  "Glatt",
+        "color":  "#687558"
+    },
+    {
+        "name":  "RAL 6011",
+        "gloss":  "Feinstruktur",
+        "color":  "#687558"
+    },
+    {
+        "name":  "RAL 6011",
+        "gloss":  "Glänzend",
+        "color":  "#687558"
+    },
+    {
+        "name":  "RAL 6011",
+        "gloss":  "Matt",
+        "color":  "#687558"
+    },
+    {
+        "name":  "RAL 6012",
+        "gloss":  "Matt",
+        "color":  "#293433"
+    },
+    {
+        "name":  "RAL 6012",
+        "gloss":  "Glatt",
+        "color":  "#293433"
+    },
+    {
+        "name":  "RAL 6012",
+        "gloss":  "Feinstruktur",
+        "color":  "#293433"
+    },
+    {
+        "name":  "RAL 6012",
+        "gloss":  "S-Glänzend",
+        "color":  "#293433"
+    },
+    {
+        "name":  "RAL 6012",
+        "gloss":  "Glänzend",
+        "color":  "#293433"
+    },
+    {
+        "name":  "RAL 6013",
+        "gloss":  "Feinstruktur",
+        "color":  "#746E56"
+    },
+    {
+        "name":  "RAL 6013",
+        "gloss":  "S-Glänzend",
+        "color":  "#746E56"
+    },
+    {
+        "name":  "RAL 6013",
+        "gloss":  "Glänzend",
+        "color":  "#746E56"
+    },
+    {
+        "name":  "RAL 6013",
+        "gloss":  "Glatt",
+        "color":  "#746E56"
+    },
+    {
+        "name":  "RAL 6013",
+        "gloss":  "Matt",
+        "color":  "#746E56"
+    },
+    {
+        "name":  "RAL 6014",
+        "gloss":  "Feinstruktur",
+        "color":  "#3D3A30"
+    },
+    {
+        "name":  "RAL 6014",
+        "gloss":  "Matt",
+        "color":  "#3D3A30"
+    },
+    {
+        "name":  "RAL 6014",
+        "gloss":  "S-Glänzend",
+        "color":  "#3D3A30"
+    },
+    {
+        "name":  "RAL 6014",
+        "gloss":  "Glatt",
+        "color":  "#3D3A30"
+    },
+    {
+        "name":  "RAL 6014",
+        "gloss":  "Glänzend",
+        "color":  "#3D3A30"
+    },
+    {
+        "name":  "RAL 6015",
+        "gloss":  "S-Glänzend",
+        "color":  "#353833"
+    },
+    {
+        "name":  "RAL 6015",
+        "gloss":  "Glänzend",
+        "color":  "#353833"
+    },
+    {
+        "name":  "RAL 6015",
+        "gloss":  "Glatt",
+        "color":  "#353833"
+    },
+    {
+        "name":  "RAL 6015",
+        "gloss":  "Feinstruktur",
+        "color":  "#353833"
+    },
+    {
+        "name":  "RAL 6015",
+        "gloss":  "Matt",
+        "color":  "#353833"
+    },
+    {
+        "name":  "RAL 6016",
+        "gloss":  "Glänzend",
+        "color":  "#125F47"
+    },
+    {
+        "name":  "RAL 6016",
+        "gloss":  "S-Glänzend",
+        "color":  "#125F47"
+    },
+    {
+        "name":  "RAL 6016",
+        "gloss":  "Glatt",
+        "color":  "#125F47"
+    },
+    {
+        "name":  "RAL 6016",
+        "gloss":  "Feinstruktur",
+        "color":  "#125F47"
+    },
+    {
+        "name":  "RAL 6016",
+        "gloss":  "Matt",
+        "color":  "#125F47"
+    },
+    {
+        "name":  "RAL 6017",
+        "gloss":  "Matt",
+        "color":  "#5B7942"
+    },
+    {
+        "name":  "RAL 6017",
+        "gloss":  "Glatt",
+        "color":  "#5B7942"
+    },
+    {
+        "name":  "RAL 6017",
+        "gloss":  "Glänzend",
+        "color":  "#5B7942"
+    },
+    {
+        "name":  "RAL 6017",
+        "gloss":  "S-Glänzend",
+        "color":  "#5B7942"
+    },
+    {
+        "name":  "RAL 6017",
+        "gloss":  "Feinstruktur",
+        "color":  "#5B7942"
+    },
+    {
+        "name":  "RAL 6018",
+        "gloss":  "Glatt",
+        "color":  "#659444"
+    },
+    {
+        "name":  "RAL 6018",
+        "gloss":  "Feinstruktur",
+        "color":  "#659444"
+    },
+    {
+        "name":  "RAL 6018",
+        "gloss":  "S-Glänzend",
+        "color":  "#659444"
+    },
+    {
+        "name":  "RAL 6018",
+        "gloss":  "Matt",
+        "color":  "#659444"
+    },
+    {
+        "name":  "RAL 6018",
+        "gloss":  "Glänzend",
+        "color":  "#659444"
+    },
+    {
+        "name":  "RAL 6019",
+        "gloss":  "S-Glänzend",
+        "color":  "#BACDAE"
+    },
+    {
+        "name":  "RAL 6019",
+        "gloss":  "Glatt",
+        "color":  "#BACDAE"
+    },
+    {
+        "name":  "RAL 6019",
+        "gloss":  "Feinstruktur",
+        "color":  "#BACDAE"
+    },
+    {
+        "name":  "RAL 6019",
+        "gloss":  "Matt",
+        "color":  "#BACDAE"
+    },
+    {
+        "name":  "RAL 6019",
+        "gloss":  "Glänzend",
+        "color":  "#BACDAE"
+    },
+    {
+        "name":  "RAL 6020",
+        "gloss":  "Glatt",
+        "color":  "#343C2E"
+    },
+    {
+        "name":  "RAL 6020",
+        "gloss":  "Matt",
+        "color":  "#343C2E"
+    },
+    {
+        "name":  "RAL 6020",
+        "gloss":  "Feinstruktur",
+        "color":  "#343C2E"
+    },
+    {
+        "name":  "RAL 6020",
+        "gloss":  "S-Glänzend",
+        "color":  "#343C2E"
+    },
+    {
+        "name":  "RAL 6020",
+        "gloss":  "Glänzend",
+        "color":  "#343C2E"
+    },
+    {
+        "name":  "RAL 6021",
+        "gloss":  "S-Glänzend",
+        "color":  "#869577"
+    },
+    {
+        "name":  "RAL 6021",
+        "gloss":  "Feinstruktur",
+        "color":  "#869577"
+    },
+    {
+        "name":  "RAL 6021",
+        "gloss":  "Glänzend",
+        "color":  "#869577"
+    },
+    {
+        "name":  "RAL 6021",
+        "gloss":  "Matt",
+        "color":  "#869577"
+    },
+    {
+        "name":  "RAL 6021",
+        "gloss":  "Glatt",
+        "color":  "#869577"
+    },
+    {
+        "name":  "RAL 6022",
+        "gloss":  "Glatt",
+        "color":  "#332F26"
+    },
+    {
+        "name":  "RAL 6022",
+        "gloss":  "Matt",
+        "color":  "#332F26"
+    },
+    {
+        "name":  "RAL 6022",
+        "gloss":  "S-Glänzend",
+        "color":  "#332F26"
+    },
+    {
+        "name":  "RAL 6022",
+        "gloss":  "Glänzend",
+        "color":  "#332F26"
+    },
+    {
+        "name":  "RAL 6022",
+        "gloss":  "Feinstruktur",
+        "color":  "#332F26"
+    },
+    {
+        "name":  "RAL 6024",
+        "gloss":  "Feinstruktur",
+        "color":  "#207C4D"
+    },
+    {
+        "name":  "RAL 6024",
+        "gloss":  "Matt",
+        "color":  "#207C4D"
+    },
+    {
+        "name":  "RAL 6024",
+        "gloss":  "S-Glänzend",
+        "color":  "#207C4D"
+    },
+    {
+        "name":  "RAL 6024",
+        "gloss":  "Glänzend",
+        "color":  "#207C4D"
+    },
+    {
+        "name":  "RAL 6024",
+        "gloss":  "Glatt",
+        "color":  "#207C4D"
+    },
+    {
+        "name":  "RAL 6025",
+        "gloss":  "Feinstruktur",
+        "color":  "#58653D"
+    },
+    {
+        "name":  "RAL 6025",
+        "gloss":  "Glatt",
+        "color":  "#58653D"
+    },
+    {
+        "name":  "RAL 6025",
+        "gloss":  "Matt",
+        "color":  "#58653D"
+    },
+    {
+        "name":  "RAL 6025",
+        "gloss":  "Glänzend",
+        "color":  "#58653D"
+    },
+    {
+        "name":  "RAL 6025",
+        "gloss":  "S-Glänzend",
+        "color":  "#58653D"
+    },
+    {
+        "name":  "RAL 6026",
+        "gloss":  "S-Glänzend",
+        "color":  "#035344"
+    },
+    {
+        "name":  "RAL 6026",
+        "gloss":  "Glatt",
+        "color":  "#035344"
+    },
+    {
+        "name":  "RAL 6026",
+        "gloss":  "Glänzend",
+        "color":  "#035344"
+    },
+    {
+        "name":  "RAL 6026",
+        "gloss":  "Matt",
+        "color":  "#035344"
+    },
+    {
+        "name":  "RAL 6026",
+        "gloss":  "Feinstruktur",
+        "color":  "#035344"
+    },
+    {
+        "name":  "RAL 6027",
+        "gloss":  "Feinstruktur",
+        "color":  "#84B9B6"
+    },
+    {
+        "name":  "RAL 6027",
+        "gloss":  "S-Glänzend",
+        "color":  "#84B9B6"
+    },
+    {
+        "name":  "RAL 6027",
+        "gloss":  "Glänzend",
+        "color":  "#84B9B6"
+    },
+    {
+        "name":  "RAL 6027",
+        "gloss":  "Matt",
+        "color":  "#84B9B6"
+    },
+    {
+        "name":  "RAL 6027",
+        "gloss":  "Glatt",
+        "color":  "#84B9B6"
+    },
+    {
+        "name":  "RAL 6028",
+        "gloss":  "Matt",
+        "color":  "#324B3E"
+    },
+    {
+        "name":  "RAL 6028",
+        "gloss":  "Glänzend",
+        "color":  "#324B3E"
+    },
+    {
+        "name":  "RAL 6028",
+        "gloss":  "S-Glänzend",
+        "color":  "#324B3E"
+    },
+    {
+        "name":  "RAL 6028",
+        "gloss":  "Glatt",
+        "color":  "#324B3E"
+    },
+    {
+        "name":  "RAL 6028",
+        "gloss":  "Feinstruktur",
+        "color":  "#324B3E"
+    },
+    {
+        "name":  "RAL 6029",
+        "gloss":  "Glatt",
+        "color":  "#0D673D"
+    },
+    {
+        "name":  "RAL 6029",
+        "gloss":  "Feinstruktur",
+        "color":  "#0D673D"
+    },
+    {
+        "name":  "RAL 6029",
+        "gloss":  "Glänzend",
+        "color":  "#0D673D"
+    },
+    {
+        "name":  "RAL 6029",
+        "gloss":  "S-Glänzend",
+        "color":  "#0D673D"
+    },
+    {
+        "name":  "RAL 6029",
+        "gloss":  "Matt",
+        "color":  "#0D673D"
+    },
+    {
+        "name":  "RAL 6032",
+        "gloss":  "Glatt",
+        "color":  "#247146"
+    },
+    {
+        "name":  "RAL 6032",
+        "gloss":  "Feinstruktur",
+        "color":  "#247146"
+    },
+    {
+        "name":  "RAL 6032",
+        "gloss":  "Glänzend",
+        "color":  "#247146"
+    },
+    {
+        "name":  "RAL 6032",
+        "gloss":  "S-Glänzend",
+        "color":  "#247146"
+    },
+    {
+        "name":  "RAL 6032",
+        "gloss":  "Matt",
+        "color":  "#247146"
+    },
+    {
+        "name":  "RAL 6033",
+        "gloss":  "Glänzend",
+        "color":  "#4C8079"
+    },
+    {
+        "name":  "RAL 6033",
+        "gloss":  "Feinstruktur",
+        "color":  "#4C8079"
+    },
+    {
+        "name":  "RAL 6033",
+        "gloss":  "Matt",
+        "color":  "#4C8079"
+    },
+    {
+        "name":  "RAL 6033",
+        "gloss":  "S-Glänzend",
+        "color":  "#4C8079"
+    },
+    {
+        "name":  "RAL 6033",
+        "gloss":  "Glatt",
+        "color":  "#4C8079"
+    },
+    {
+        "name":  "RAL 6034",
+        "gloss":  "Glatt",
+        "color":  "#80AAAB"
+    },
+    {
+        "name":  "RAL 6034",
+        "gloss":  "Matt",
+        "color":  "#80AAAB"
+    },
+    {
+        "name":  "RAL 6034",
+        "gloss":  "Glänzend",
+        "color":  "#80AAAB"
+    },
+    {
+        "name":  "RAL 6034",
+        "gloss":  "S-Glänzend",
+        "color":  "#80AAAB"
+    },
+    {
+        "name":  "RAL 6034",
+        "gloss":  "Feinstruktur",
+        "color":  "#80AAAB"
+    },
+    {
+        "name":  "RAL 6035",
+        "gloss":  "Matt",
+        "color":  "#33653C"
+    },
+    {
+        "name":  "RAL 6035",
+        "gloss":  "Feinstruktur",
+        "color":  "#33653C"
+    },
+    {
+        "name":  "RAL 6035",
+        "gloss":  "S-Glänzend",
+        "color":  "#33653C"
+    },
+    {
+        "name":  "RAL 6035",
+        "gloss":  "Glänzend",
+        "color":  "#33653C"
+    },
+    {
+        "name":  "RAL 6035",
+        "gloss":  "Glatt",
+        "color":  "#33653C"
+    },
+    {
+        "name":  "RAL 6036",
+        "gloss":  "Matt",
+        "color":  "#316155"
+    },
+    {
+        "name":  "RAL 6036",
+        "gloss":  "Glatt",
+        "color":  "#316155"
+    },
+    {
+        "name":  "RAL 6036",
+        "gloss":  "Glänzend",
+        "color":  "#316155"
+    },
+    {
+        "name":  "RAL 6036",
+        "gloss":  "Feinstruktur",
+        "color":  "#316155"
+    },
+    {
+        "name":  "RAL 6036",
+        "gloss":  "S-Glänzend",
+        "color":  "#316155"
+    },
+    {
+        "name":  "RAL 7000",
+        "gloss":  "Feinstruktur",
+        "color":  "#788389"
+    },
+    {
+        "name":  "RAL 7000",
+        "gloss":  "Glänzend",
+        "color":  "#788389"
+    },
+    {
+        "name":  "RAL 7000",
+        "gloss":  "S-Glänzend",
+        "color":  "#788389"
+    },
+    {
+        "name":  "RAL 7000",
+        "gloss":  "Glatt",
+        "color":  "#788389"
+    },
+    {
+        "name":  "RAL 7000",
+        "gloss":  "Matt",
+        "color":  "#788389"
+    },
+    {
+        "name":  "RAL 7001",
+        "gloss":  "Glänzend",
+        "color":  "#899196"
+    },
+    {
+        "name":  "RAL 7001",
+        "gloss":  "Feinstruktur",
+        "color":  "#899196"
+    },
+    {
+        "name":  "RAL 7001",
+        "gloss":  "Matt",
+        "color":  "#899196"
+    },
+    {
+        "name":  "RAL 7001",
+        "gloss":  "Glatt",
+        "color":  "#899196"
+    },
+    {
+        "name":  "RAL 7001",
+        "gloss":  "S-Glänzend",
+        "color":  "#899196"
+    },
+    {
+        "name":  "RAL 7002",
+        "gloss":  "Glatt",
+        "color":  "#7C7565"
+    },
+    {
+        "name":  "RAL 7002",
+        "gloss":  "Glänzend",
+        "color":  "#7C7565"
+    },
+    {
+        "name":  "RAL 7002",
+        "gloss":  "Matt",
+        "color":  "#7C7565"
+    },
+    {
+        "name":  "RAL 7002",
+        "gloss":  "S-Glänzend",
+        "color":  "#7C7565"
+    },
+    {
+        "name":  "RAL 7002",
+        "gloss":  "Feinstruktur",
+        "color":  "#7C7565"
+    },
+    {
+        "name":  "RAL 7003",
+        "gloss":  "S-Glänzend",
+        "color":  "#737166"
+    },
+    {
+        "name":  "RAL 7003",
+        "gloss":  "Matt",
+        "color":  "#737166"
+    },
+    {
+        "name":  "RAL 7003",
+        "gloss":  "Glatt",
+        "color":  "#737166"
+    },
+    {
+        "name":  "RAL 7003",
+        "gloss":  "Feinstruktur",
+        "color":  "#737166"
+    },
+    {
+        "name":  "RAL 7003",
+        "gloss":  "Glänzend",
+        "color":  "#737166"
+    },
+    {
+        "name":  "RAL 7004",
+        "gloss":  "S-Glänzend",
+        "color":  "#98999B"
+    },
+    {
+        "name":  "RAL 7004",
+        "gloss":  "Matt",
+        "color":  "#98999B"
+    },
+    {
+        "name":  "RAL 7004",
+        "gloss":  "Glatt",
+        "color":  "#98999B"
+    },
+    {
+        "name":  "RAL 7004",
+        "gloss":  "Feinstruktur",
+        "color":  "#98999B"
+    },
+    {
+        "name":  "RAL 7004",
+        "gloss":  "Glänzend",
+        "color":  "#98999B"
+    },
+    {
+        "name":  "RAL 7005",
+        "gloss":  "Glatt",
+        "color":  "#656866"
+    },
+    {
+        "name":  "RAL 7005",
+        "gloss":  "Glänzend",
+        "color":  "#656866"
+    },
+    {
+        "name":  "RAL 7005",
+        "gloss":  "S-Glänzend",
+        "color":  "#656866"
+    },
+    {
+        "name":  "RAL 7005",
+        "gloss":  "Feinstruktur",
+        "color":  "#656866"
+    },
+    {
+        "name":  "RAL 7005",
+        "gloss":  "Matt",
+        "color":  "#656866"
+    },
+    {
+        "name":  "RAL 7006",
+        "gloss":  "S-Glänzend",
+        "color":  "#6E645A"
+    },
+    {
+        "name":  "RAL 7006",
+        "gloss":  "Glänzend",
+        "color":  "#6E645A"
+    },
+    {
+        "name":  "RAL 7006",
+        "gloss":  "Matt",
+        "color":  "#6E645A"
+    },
+    {
+        "name":  "RAL 7006",
+        "gloss":  "Glatt",
+        "color":  "#6E645A"
+    },
+    {
+        "name":  "RAL 7006",
+        "gloss":  "Feinstruktur",
+        "color":  "#6E645A"
+    },
+    {
+        "name":  "RAL 7008",
+        "gloss":  "S-Glänzend",
+        "color":  "#6D5A3E"
+    },
+    {
+        "name":  "RAL 7008",
+        "gloss":  "Matt",
+        "color":  "#6D5A3E"
+    },
+    {
+        "name":  "RAL 7008",
+        "gloss":  "Glatt",
+        "color":  "#6D5A3E"
+    },
+    {
+        "name":  "RAL 7008",
+        "gloss":  "Glänzend",
+        "color":  "#6D5A3E"
+    },
+    {
+        "name":  "RAL 7008",
+        "gloss":  "Feinstruktur",
+        "color":  "#6D5A3E"
+    },
+    {
+        "name":  "RAL 7009",
+        "gloss":  "Glatt",
+        "color":  "#4D514A"
+    },
+    {
+        "name":  "RAL 7009",
+        "gloss":  "S-Glänzend",
+        "color":  "#4D514A"
+    },
+    {
+        "name":  "RAL 7009",
+        "gloss":  "Matt",
+        "color":  "#4D514A"
+    },
+    {
+        "name":  "RAL 7009",
+        "gloss":  "Glänzend",
+        "color":  "#4D514A"
+    },
+    {
+        "name":  "RAL 7009",
+        "gloss":  "Feinstruktur",
+        "color":  "#4D514A"
+    },
+    {
+        "name":  "RAL 7010",
+        "gloss":  "Glatt",
+        "color":  "#515350"
+    },
+    {
+        "name":  "RAL 7010",
+        "gloss":  "S-Glänzend",
+        "color":  "#515350"
+    },
+    {
+        "name":  "RAL 7010",
+        "gloss":  "Matt",
+        "color":  "#515350"
+    },
+    {
+        "name":  "RAL 7010",
+        "gloss":  "Glänzend",
+        "color":  "#515350"
+    },
+    {
+        "name":  "RAL 7010",
+        "gloss":  "Feinstruktur",
+        "color":  "#515350"
+    },
+    {
+        "name":  "RAL 7011",
+        "gloss":  "Matt",
+        "color":  "#4A5154"
+    },
+    {
+        "name":  "RAL 7011",
+        "gloss":  "S-Glänzend",
+        "color":  "#4A5154"
+    },
+    {
+        "name":  "RAL 7011",
+        "gloss":  "Feinstruktur",
+        "color":  "#4A5154"
+    },
+    {
+        "name":  "RAL 7011",
+        "gloss":  "Glänzend",
+        "color":  "#4A5154"
+    },
+    {
+        "name":  "RAL 7011",
+        "gloss":  "Glatt",
+        "color":  "#4A5154"
+    },
+    {
+        "name":  "RAL 7012",
+        "gloss":  "Glatt",
+        "color":  "#515759"
+    },
+    {
+        "name":  "RAL 7012",
+        "gloss":  "Feinstruktur",
+        "color":  "#515759"
+    },
+    {
+        "name":  "RAL 7012",
+        "gloss":  "Glänzend",
+        "color":  "#515759"
+    },
+    {
+        "name":  "RAL 7012",
+        "gloss":  "S-Glänzend",
+        "color":  "#515759"
+    },
+    {
+        "name":  "RAL 7012",
+        "gloss":  "Matt",
+        "color":  "#515759"
+    },
+    {
+        "name":  "RAL 7013",
+        "gloss":  "S-Glänzend",
+        "color":  "#4C483F"
+    },
+    {
+        "name":  "RAL 7013",
+        "gloss":  "Glatt",
+        "color":  "#4C483F"
+    },
+    {
+        "name":  "RAL 7013",
+        "gloss":  "Matt",
+        "color":  "#4C483F"
+    },
+    {
+        "name":  "RAL 7013",
+        "gloss":  "Glänzend",
+        "color":  "#4C483F"
+    },
+    {
+        "name":  "RAL 7013",
+        "gloss":  "Feinstruktur",
+        "color":  "#4C483F"
+    },
+    {
+        "name":  "RAL 7015",
+        "gloss":  "Feinstruktur",
+        "color":  "#474A50"
+    },
+    {
+        "name":  "RAL 7015",
+        "gloss":  "Glänzend",
+        "color":  "#474A50"
+    },
+    {
+        "name":  "RAL 7015",
+        "gloss":  "Matt",
+        "color":  "#474A50"
+    },
+    {
+        "name":  "RAL 7015",
+        "gloss":  "Glatt",
+        "color":  "#474A50"
+    },
+    {
+        "name":  "RAL 7015",
+        "gloss":  "S-Glänzend",
+        "color":  "#474A50"
+    },
+    {
+        "name":  "RAL 7016",
+        "gloss":  "Glänzend",
+        "color":  "#363D41"
+    },
+    {
+        "name":  "RAL 7016",
+        "gloss":  "Matt",
+        "color":  "#363D41"
+    },
+    {
+        "name":  "RAL 7016",
+        "gloss":  "S-Glänzend",
+        "color":  "#363D41"
+    },
+    {
+        "name":  "RAL 7016",
+        "gloss":  "Feinstruktur",
+        "color":  "#363D41"
+    },
+    {
+        "name":  "RAL 7016",
+        "gloss":  "Glatt",
+        "color":  "#363D41"
+    },
+    {
+        "name":  "RAL 7019",
+        "gloss":  "Feinstruktur",
+        "color":  "#000000"
+    },
+    {
+        "name":  "RAL 7019",
+        "gloss":  "Matt",
+        "color":  "#000000"
+    },
+    {
+        "name":  "RAL 7019",
+        "gloss":  "Glatt",
+        "color":  "#000000"
+    },
+    {
+        "name":  "RAL 7019",
+        "gloss":  "S-Glänzend",
+        "color":  "#000000"
+    },
+    {
+        "name":  "RAL 7019",
+        "gloss":  "Glänzend",
+        "color":  "#000000"
+    },
+    {
+        "name":  "RAL 7021",
+        "gloss":  "Feinstruktur",
+        "color":  "#272B2E"
+    },
+    {
+        "name":  "RAL 7021",
+        "gloss":  "Glatt",
+        "color":  "#272B2E"
+    },
+    {
+        "name":  "RAL 7021",
+        "gloss":  "Matt",
+        "color":  "#272B2E"
+    },
+    {
+        "name":  "RAL 7021",
+        "gloss":  "S-Glänzend",
+        "color":  "#272B2E"
+    },
+    {
+        "name":  "RAL 7021",
+        "gloss":  "Glänzend",
+        "color":  "#272B2E"
+    },
+    {
+        "name":  "RAL 7022",
+        "gloss":  "Glatt",
+        "color":  "#45433F"
+    },
+    {
+        "name":  "RAL 7022",
+        "gloss":  "Glänzend",
+        "color":  "#45433F"
+    },
+    {
+        "name":  "RAL 7022",
+        "gloss":  "Feinstruktur",
+        "color":  "#45433F"
+    },
+    {
+        "name":  "RAL 7022",
+        "gloss":  "Matt",
+        "color":  "#45433F"
+    },
+    {
+        "name":  "RAL 7022",
+        "gloss":  "S-Glänzend",
+        "color":  "#45433F"
+    },
+    {
+        "name":  "RAL 7023",
+        "gloss":  "Glänzend",
+        "color":  "#797A71"
+    },
+    {
+        "name":  "RAL 7023",
+        "gloss":  "Matt",
+        "color":  "#797A71"
+    },
+    {
+        "name":  "RAL 7023",
+        "gloss":  "Glatt",
+        "color":  "#797A71"
+    },
+    {
+        "name":  "RAL 7023",
+        "gloss":  "S-Glänzend",
+        "color":  "#797A71"
+    },
+    {
+        "name":  "RAL 7023",
+        "gloss":  "Feinstruktur",
+        "color":  "#797A71"
+    },
+    {
+        "name":  "RAL 7024",
+        "gloss":  "Matt",
+        "color":  "#3E4146"
+    },
+    {
+        "name":  "RAL 7024",
+        "gloss":  "S-Glänzend",
+        "color":  "#3E4146"
+    },
+    {
+        "name":  "RAL 7024",
+        "gloss":  "Glatt",
+        "color":  "#3E4146"
+    },
+    {
+        "name":  "RAL 7024",
+        "gloss":  "Glänzend",
+        "color":  "#3E4146"
+    },
+    {
+        "name":  "RAL 7024",
+        "gloss":  "Feinstruktur",
+        "color":  "#3E4146"
+    },
+    {
+        "name":  "RAL 7026",
+        "gloss":  "Feinstruktur",
+        "color":  "#313B3E"
+    },
+    {
+        "name":  "RAL 7026",
+        "gloss":  "S-Glänzend",
+        "color":  "#313B3E"
+    },
+    {
+        "name":  "RAL 7026",
+        "gloss":  "Matt",
+        "color":  "#313B3E"
+    },
+    {
+        "name":  "RAL 7026",
+        "gloss":  "Glänzend",
+        "color":  "#313B3E"
+    },
+    {
+        "name":  "RAL 7026",
+        "gloss":  "Glatt",
+        "color":  "#313B3E"
+    },
+    {
+        "name":  "RAL 7030",
+        "gloss":  "Feinstruktur",
+        "color":  "#8E8A82"
+    },
+    {
+        "name":  "RAL 7030",
+        "gloss":  "Glatt",
+        "color":  "#8E8A82"
+    },
+    {
+        "name":  "RAL 7030",
+        "gloss":  "Glänzend",
+        "color":  "#8E8A82"
+    },
+    {
+        "name":  "RAL 7030",
+        "gloss":  "S-Glänzend",
+        "color":  "#8E8A82"
+    },
+    {
+        "name":  "RAL 7030",
+        "gloss":  "Matt",
+        "color":  "#8E8A82"
+    },
+    {
+        "name":  "RAL 7031",
+        "gloss":  "Feinstruktur",
+        "color":  "#58646A"
+    },
+    {
+        "name":  "RAL 7031",
+        "gloss":  "Glatt",
+        "color":  "#58646A"
+    },
+    {
+        "name":  "RAL 7031",
+        "gloss":  "S-Glänzend",
+        "color":  "#58646A"
+    },
+    {
+        "name":  "RAL 7031",
+        "gloss":  "Glänzend",
+        "color":  "#58646A"
+    },
+    {
+        "name":  "RAL 7031",
+        "gloss":  "Matt",
+        "color":  "#58646A"
+    },
+    {
+        "name":  "RAL 7032",
+        "gloss":  "Glänzend",
+        "color":  "#B5B1A3"
+    },
+    {
+        "name":  "RAL 7032",
+        "gloss":  "Glatt",
+        "color":  "#B5B1A3"
+    },
+    {
+        "name":  "RAL 7032",
+        "gloss":  "S-Glänzend",
+        "color":  "#B5B1A3"
+    },
+    {
+        "name":  "RAL 7032",
+        "gloss":  "Matt",
+        "color":  "#B5B1A3"
+    },
+    {
+        "name":  "RAL 7032",
+        "gloss":  "Feinstruktur",
+        "color":  "#B5B1A3"
+    },
+    {
+        "name":  "RAL 7033",
+        "gloss":  "Matt",
+        "color":  "#7A7D70"
+    },
+    {
+        "name":  "RAL 7033",
+        "gloss":  "S-Glänzend",
+        "color":  "#7A7D70"
+    },
+    {
+        "name":  "RAL 7033",
+        "gloss":  "Glatt",
+        "color":  "#7A7D70"
+    },
+    {
+        "name":  "RAL 7033",
+        "gloss":  "Glänzend",
+        "color":  "#7A7D70"
+    },
+    {
+        "name":  "RAL 7033",
+        "gloss":  "Feinstruktur",
+        "color":  "#7A7D70"
+    },
+    {
+        "name":  "RAL 7034",
+        "gloss":  "Matt",
+        "color":  "#8D8470"
+    },
+    {
+        "name":  "RAL 7034",
+        "gloss":  "S-Glänzend",
+        "color":  "#8D8470"
+    },
+    {
+        "name":  "RAL 7034",
+        "gloss":  "Glatt",
+        "color":  "#8D8470"
+    },
+    {
+        "name":  "RAL 7034",
+        "gloss":  "Feinstruktur",
+        "color":  "#8D8470"
+    },
+    {
+        "name":  "RAL 7034",
+        "gloss":  "Glänzend",
+        "color":  "#8D8470"
+    },
+    {
+        "name":  "RAL 7035",
+        "gloss":  "S-Glänzend",
+        "color":  "#C8CCC9"
+    },
+    {
+        "name":  "RAL 7035",
+        "gloss":  "Glänzend",
+        "color":  "#C8CCC9"
+    },
+    {
+        "name":  "RAL 7035",
+        "gloss":  "Feinstruktur",
+        "color":  "#C8CCC9"
+    },
+    {
+        "name":  "RAL 7035",
+        "gloss":  "Glatt",
+        "color":  "#C8CCC9"
+    },
+    {
+        "name":  "RAL 7035",
+        "gloss":  "Matt",
+        "color":  "#C8CCC9"
+    },
+    {
+        "name":  "RAL 7036",
+        "gloss":  "Glatt",
+        "color":  "#918F90"
+    },
+    {
+        "name":  "RAL 7036",
+        "gloss":  "Matt",
+        "color":  "#918F90"
+    },
+    {
+        "name":  "RAL 7036",
+        "gloss":  "S-Glänzend",
+        "color":  "#918F90"
+    },
+    {
+        "name":  "RAL 7036",
+        "gloss":  "Feinstruktur",
+        "color":  "#918F90"
+    },
+    {
+        "name":  "RAL 7036",
+        "gloss":  "Glänzend",
+        "color":  "#918F90"
+    },
+    {
+        "name":  "RAL 7037",
+        "gloss":  "Glänzend",
+        "color":  "#777979"
+    },
+    {
+        "name":  "RAL 7037",
+        "gloss":  "Matt",
+        "color":  "#777979"
+    },
+    {
+        "name":  "RAL 7037",
+        "gloss":  "Glatt",
+        "color":  "#777979"
+    },
+    {
+        "name":  "RAL 7037",
+        "gloss":  "Feinstruktur",
+        "color":  "#777979"
+    },
+    {
+        "name":  "RAL 7037",
+        "gloss":  "S-Glänzend",
+        "color":  "#777979"
+    },
+    {
+        "name":  "RAL 7038",
+        "gloss":  "Glänzend",
+        "color":  "#AFB2AC"
+    },
+    {
+        "name":  "RAL 7038",
+        "gloss":  "Glatt",
+        "color":  "#AFB2AC"
+    },
+    {
+        "name":  "RAL 7038",
+        "gloss":  "Matt",
+        "color":  "#AFB2AC"
+    },
+    {
+        "name":  "RAL 7038",
+        "gloss":  "Feinstruktur",
+        "color":  "#AFB2AC"
+    },
+    {
+        "name":  "RAL 7038",
+        "gloss":  "S-Glänzend",
+        "color":  "#AFB2AC"
+    },
+    {
+        "name":  "RAL 7039",
+        "gloss":  "Matt",
+        "color":  "#605D57"
+    },
+    {
+        "name":  "RAL 7039",
+        "gloss":  "Feinstruktur",
+        "color":  "#605D57"
+    },
+    {
+        "name":  "RAL 7039",
+        "gloss":  "Glänzend",
+        "color":  "#605D57"
+    },
+    {
+        "name":  "RAL 7039",
+        "gloss":  "S-Glänzend",
+        "color":  "#605D57"
+    },
+    {
+        "name":  "RAL 7039",
+        "gloss":  "Glatt",
+        "color":  "#605D57"
+    },
+    {
+        "name":  "RAL 7040",
+        "gloss":  "Matt",
+        "color":  "#5C6368"
+    },
+    {
+        "name":  "RAL 7040",
+        "gloss":  "S-Glänzend",
+        "color":  "#5C6368"
+    },
+    {
+        "name":  "RAL 7040",
+        "gloss":  "Glänzend",
+        "color":  "#5C6368"
+    },
+    {
+        "name":  "RAL 7040",
+        "gloss":  "Glatt",
+        "color":  "#5C6368"
+    },
+    {
+        "name":  "RAL 7040",
+        "gloss":  "Feinstruktur",
+        "color":  "#5C6368"
+    },
+    {
+        "name":  "RAL 7042",
+        "gloss":  "Matt",
+        "color":  "#8B9191"
+    },
+    {
+        "name":  "RAL 7042",
+        "gloss":  "Glatt",
+        "color":  "#8B9191"
+    },
+    {
+        "name":  "RAL 7042",
+        "gloss":  "Feinstruktur",
+        "color":  "#8B9191"
+    },
+    {
+        "name":  "RAL 7042",
+        "gloss":  "Glänzend",
+        "color":  "#8B9191"
+    },
+    {
+        "name":  "RAL 7042",
+        "gloss":  "S-Glänzend",
+        "color":  "#8B9191"
+    },
+    {
+        "name":  "RAL 7043",
+        "gloss":  "Matt",
+        "color":  "#454948"
+    },
+    {
+        "name":  "RAL 7043",
+        "gloss":  "S-Glänzend",
+        "color":  "#454948"
+    },
+    {
+        "name":  "RAL 7043",
+        "gloss":  "Glatt",
+        "color":  "#454948"
+    },
+    {
+        "name":  "RAL 7043",
+        "gloss":  "Glänzend",
+        "color":  "#454948"
+    },
+    {
+        "name":  "RAL 7043",
+        "gloss":  "Feinstruktur",
+        "color":  "#454948"
+    },
+    {
+        "name":  "RAL 7044",
+        "gloss":  "S-Glänzend",
+        "color":  "#B8B5AC"
+    },
+    {
+        "name":  "RAL 7044",
+        "gloss":  "Matt",
+        "color":  "#B8B5AC"
+    },
+    {
+        "name":  "RAL 7044",
+        "gloss":  "Glänzend",
+        "color":  "#B8B5AC"
+    },
+    {
+        "name":  "RAL 7044",
+        "gloss":  "Glatt",
+        "color":  "#B8B5AC"
+    },
+    {
+        "name":  "RAL 7044",
+        "gloss":  "Feinstruktur",
+        "color":  "#B8B5AC"
+    },
+    {
+        "name":  "RAL 7045",
+        "gloss":  "S-Glänzend",
+        "color":  "#878F92"
+    },
+    {
+        "name":  "RAL 7045",
+        "gloss":  "Matt",
+        "color":  "#878F92"
+    },
+    {
+        "name":  "RAL 7045",
+        "gloss":  "Glatt",
+        "color":  "#878F92"
+    },
+    {
+        "name":  "RAL 7045",
+        "gloss":  "Glänzend",
+        "color":  "#878F92"
+    },
+    {
+        "name":  "RAL 7045",
+        "gloss":  "Feinstruktur",
+        "color":  "#878F92"
+    },
+    {
+        "name":  "RAL 7046",
+        "gloss":  "Matt",
+        "color":  "#788085"
+    },
+    {
+        "name":  "RAL 7046",
+        "gloss":  "Glatt",
+        "color":  "#788085"
+    },
+    {
+        "name":  "RAL 7046",
+        "gloss":  "S-Glänzend",
+        "color":  "#788085"
+    },
+    {
+        "name":  "RAL 7046",
+        "gloss":  "Feinstruktur",
+        "color":  "#788085"
+    },
+    {
+        "name":  "RAL 7046",
+        "gloss":  "Glänzend",
+        "color":  "#788085"
+    },
+    {
+        "name":  "RAL 7047",
+        "gloss":  "Glänzend",
+        "color":  "#CBCBCB"
+    },
+    {
+        "name":  "RAL 7047",
+        "gloss":  "Matt",
+        "color":  "#CBCBCB"
+    },
+    {
+        "name":  "RAL 7047",
+        "gloss":  "S-Glänzend",
+        "color":  "#CBCBCB"
+    },
+    {
+        "name":  "RAL 7047",
+        "gloss":  "Glatt",
+        "color":  "#CBCBCB"
+    },
+    {
+        "name":  "RAL 7047",
+        "gloss":  "Feinstruktur",
+        "color":  "#CBCBCB"
+    },
+    {
+        "name":  "RAL 7048",
+        "gloss":  "Feinstruktur",
+        "color":  "#857E78"
+    },
+    {
+        "name":  "RAL 7048",
+        "gloss":  "Matt",
+        "color":  "#857E78"
+    },
+    {
+        "name":  "RAL 7048",
+        "gloss":  "S-Glänzend",
+        "color":  "#857E78"
+    },
+    {
+        "name":  "RAL 7048",
+        "gloss":  "Glatt",
+        "color":  "#857E78"
+    },
+    {
+        "name":  "RAL 7048",
+        "gloss":  "Glänzend",
+        "color":  "#857E78"
+    },
+    {
+        "name":  "RAL 8000",
+        "gloss":  "S-Glänzend",
+        "color":  "#7E6340"
+    },
+    {
+        "name":  "RAL 8000",
+        "gloss":  "Feinstruktur",
+        "color":  "#7E6340"
+    },
+    {
+        "name":  "RAL 8000",
+        "gloss":  "Glatt",
+        "color":  "#7E6340"
+    },
+    {
+        "name":  "RAL 8000",
+        "gloss":  "Glänzend",
+        "color":  "#7E6340"
+    },
+    {
+        "name":  "RAL 8000",
+        "gloss":  "Matt",
+        "color":  "#7E6340"
+    },
+    {
+        "name":  "RAL 8001",
+        "gloss":  "Feinstruktur",
+        "color":  "#926035"
+    },
+    {
+        "name":  "RAL 8001",
+        "gloss":  "Glänzend",
+        "color":  "#926035"
+    },
+    {
+        "name":  "RAL 8001",
+        "gloss":  "Matt",
+        "color":  "#926035"
+    },
+    {
+        "name":  "RAL 8001",
+        "gloss":  "Glatt",
+        "color":  "#926035"
+    },
+    {
+        "name":  "RAL 8001",
+        "gloss":  "S-Glänzend",
+        "color":  "#926035"
+    },
+    {
+        "name":  "RAL 8002",
+        "gloss":  "S-Glänzend",
+        "color":  "#6B463B"
+    },
+    {
+        "name":  "RAL 8002",
+        "gloss":  "Feinstruktur",
+        "color":  "#6B463B"
+    },
+    {
+        "name":  "RAL 8002",
+        "gloss":  "Matt",
+        "color":  "#6B463B"
+    },
+    {
+        "name":  "RAL 8002",
+        "gloss":  "Glänzend",
+        "color":  "#6B463B"
+    },
+    {
+        "name":  "RAL 8002",
+        "gloss":  "Glatt",
+        "color":  "#6B463B"
+    },
+    {
+        "name":  "RAL 8003",
+        "gloss":  "Glänzend",
+        "color":  "#764C33"
+    },
+    {
+        "name":  "RAL 8003",
+        "gloss":  "Feinstruktur",
+        "color":  "#764C33"
+    },
+    {
+        "name":  "RAL 8003",
+        "gloss":  "Matt",
+        "color":  "#764C33"
+    },
+    {
+        "name":  "RAL 8003",
+        "gloss":  "Glatt",
+        "color":  "#764C33"
+    },
+    {
+        "name":  "RAL 8003",
+        "gloss":  "S-Glänzend",
+        "color":  "#764C33"
+    },
+    {
+        "name":  "RAL 8004",
+        "gloss":  "Feinstruktur",
+        "color":  "#804734"
+    },
+    {
+        "name":  "RAL 8004",
+        "gloss":  "Glänzend",
+        "color":  "#804734"
+    },
+    {
+        "name":  "RAL 8004",
+        "gloss":  "Glatt",
+        "color":  "#804734"
+    },
+    {
+        "name":  "RAL 8004",
+        "gloss":  "Matt",
+        "color":  "#804734"
+    },
+    {
+        "name":  "RAL 8004",
+        "gloss":  "S-Glänzend",
+        "color":  "#804734"
+    },
+    {
+        "name":  "RAL 8007",
+        "gloss":  "Glänzend",
+        "color":  "#63412C"
+    },
+    {
+        "name":  "RAL 8007",
+        "gloss":  "Glatt",
+        "color":  "#63412C"
+    },
+    {
+        "name":  "RAL 8007",
+        "gloss":  "Matt",
+        "color":  "#63412C"
+    },
+    {
+        "name":  "RAL 8007",
+        "gloss":  "Feinstruktur",
+        "color":  "#63412C"
+    },
+    {
+        "name":  "RAL 8007",
+        "gloss":  "S-Glänzend",
+        "color":  "#63412C"
+    },
+    {
+        "name":  "RAL 8008",
+        "gloss":  "Feinstruktur",
+        "color":  "#644329"
+    },
+    {
+        "name":  "RAL 8008",
+        "gloss":  "Matt",
+        "color":  "#644329"
+    },
+    {
+        "name":  "RAL 8008",
+        "gloss":  "Glatt",
+        "color":  "#644329"
+    },
+    {
+        "name":  "RAL 8008",
+        "gloss":  "Glänzend",
+        "color":  "#644329"
+    },
+    {
+        "name":  "RAL 8008",
+        "gloss":  "S-Glänzend",
+        "color":  "#644329"
+    },
+    {
+        "name":  "RAL 8011",
+        "gloss":  "Glatt",
+        "color":  "#492B1D"
+    },
+    {
+        "name":  "RAL 8011",
+        "gloss":  "S-Glänzend",
+        "color":  "#492B1D"
+    },
+    {
+        "name":  "RAL 8011",
+        "gloss":  "Glänzend",
+        "color":  "#492B1D"
+    },
+    {
+        "name":  "RAL 8011",
+        "gloss":  "Feinstruktur",
+        "color":  "#492B1D"
+    },
+    {
+        "name":  "RAL 8011",
+        "gloss":  "Matt",
+        "color":  "#492B1D"
+    },
+    {
+        "name":  "RAL 8012",
+        "gloss":  "Glänzend",
+        "color":  "#51261E"
+    },
+    {
+        "name":  "RAL 8012",
+        "gloss":  "Matt",
+        "color":  "#51261E"
+    },
+    {
+        "name":  "RAL 8012",
+        "gloss":  "Glatt",
+        "color":  "#51261E"
+    },
+    {
+        "name":  "RAL 8012",
+        "gloss":  "S-Glänzend",
+        "color":  "#51261E"
+    },
+    {
+        "name":  "RAL 8012",
+        "gloss":  "Feinstruktur",
+        "color":  "#51261E"
+    },
+    {
+        "name":  "RAL 8014",
+        "gloss":  "Matt",
+        "color":  "#392A20"
+    },
+    {
+        "name":  "RAL 8014",
+        "gloss":  "S-Glänzend",
+        "color":  "#392A20"
+    },
+    {
+        "name":  "RAL 8014",
+        "gloss":  "Feinstruktur",
+        "color":  "#392A20"
+    },
+    {
+        "name":  "RAL 8014",
+        "gloss":  "Glänzend",
+        "color":  "#392A20"
+    },
+    {
+        "name":  "RAL 8014",
+        "gloss":  "Glatt",
+        "color":  "#392A20"
+    },
+    {
+        "name":  "RAL 8015",
+        "gloss":  "Matt",
+        "color":  "#53302B"
+    },
+    {
+        "name":  "RAL 8015",
+        "gloss":  "S-Glänzend",
+        "color":  "#53302B"
+    },
+    {
+        "name":  "RAL 8015",
+        "gloss":  "Feinstruktur",
+        "color":  "#53302B"
+    },
+    {
+        "name":  "RAL 8015",
+        "gloss":  "Glänzend",
+        "color":  "#53302B"
+    },
+    {
+        "name":  "RAL 8015",
+        "gloss":  "Glatt",
+        "color":  "#53302B"
+    },
+    {
+        "name":  "RAL 8016",
+        "gloss":  "Feinstruktur",
+        "color":  "#402821"
+    },
+    {
+        "name":  "RAL 8016",
+        "gloss":  "Glänzend",
+        "color":  "#402821"
+    },
+    {
+        "name":  "RAL 8016",
+        "gloss":  "Matt",
+        "color":  "#402821"
+    },
+    {
+        "name":  "RAL 8016",
+        "gloss":  "Glatt",
+        "color":  "#402821"
+    },
+    {
+        "name":  "RAL 8016",
+        "gloss":  "S-Glänzend",
+        "color":  "#402821"
+    },
+    {
+        "name":  "RAL 8017",
+        "gloss":  "Feinstruktur",
+        "color":  "#33231E"
+    },
+    {
+        "name":  "RAL 8017",
+        "gloss":  "Glänzend",
+        "color":  "#33231E"
+    },
+    {
+        "name":  "RAL 8017",
+        "gloss":  "Matt",
+        "color":  "#33231E"
+    },
+    {
+        "name":  "RAL 8017",
+        "gloss":  "S-Glänzend",
+        "color":  "#33231E"
+    },
+    {
+        "name":  "RAL 8017",
+        "gloss":  "Glatt",
+        "color":  "#33231E"
+    },
+    {
+        "name":  "RAL 8019",
+        "gloss":  "S-Glänzend",
+        "color":  "#3B3535"
+    },
+    {
+        "name":  "RAL 8019",
+        "gloss":  "Glänzend",
+        "color":  "#3B3535"
+    },
+    {
+        "name":  "RAL 8019",
+        "gloss":  "Feinstruktur",
+        "color":  "#3B3535"
+    },
+    {
+        "name":  "RAL 8019",
+        "gloss":  "Matt",
+        "color":  "#3B3535"
+    },
+    {
+        "name":  "RAL 8019",
+        "gloss":  "Glatt",
+        "color":  "#3B3535"
+    },
+    {
+        "name":  "RAL 8022",
+        "gloss":  "S-Glänzend",
+        "color":  "#110E0E"
+    },
+    {
+        "name":  "RAL 8022",
+        "gloss":  "Glatt",
+        "color":  "#110E0E"
+    },
+    {
+        "name":  "RAL 8022",
+        "gloss":  "Feinstruktur",
+        "color":  "#110E0E"
+    },
+    {
+        "name":  "RAL 8022",
+        "gloss":  "Matt",
+        "color":  "#110E0E"
+    },
+    {
+        "name":  "RAL 8022",
+        "gloss":  "Glänzend",
+        "color":  "#110E0E"
+    },
+    {
+        "name":  "RAL 8023",
+        "gloss":  "Glänzend",
+        "color":  "#985736"
+    },
+    {
+        "name":  "RAL 8023",
+        "gloss":  "S-Glänzend",
+        "color":  "#985736"
+    },
+    {
+        "name":  "RAL 8023",
+        "gloss":  "Glatt",
+        "color":  "#985736"
+    },
+    {
+        "name":  "RAL 8023",
+        "gloss":  "Feinstruktur",
+        "color":  "#985736"
+    },
+    {
+        "name":  "RAL 8023",
+        "gloss":  "Matt",
+        "color":  "#985736"
+    },
+    {
+        "name":  "RAL 8024",
+        "gloss":  "Glänzend",
+        "color":  "#6C4B38"
+    },
+    {
+        "name":  "RAL 8024",
+        "gloss":  "S-Glänzend",
+        "color":  "#6C4B38"
+    },
+    {
+        "name":  "RAL 8024",
+        "gloss":  "Glatt",
+        "color":  "#6C4B38"
+    },
+    {
+        "name":  "RAL 8024",
+        "gloss":  "Matt",
+        "color":  "#6C4B38"
+    },
+    {
+        "name":  "RAL 8024",
+        "gloss":  "Feinstruktur",
+        "color":  "#6C4B38"
+    },
+    {
+        "name":  "RAL 8025",
+        "gloss":  "Glatt",
+        "color":  "#6C5649"
+    },
+    {
+        "name":  "RAL 8025",
+        "gloss":  "Feinstruktur",
+        "color":  "#6C5649"
+    },
+    {
+        "name":  "RAL 8025",
+        "gloss":  "Glänzend",
+        "color":  "#6C5649"
+    },
+    {
+        "name":  "RAL 8025",
+        "gloss":  "Matt",
+        "color":  "#6C5649"
+    },
+    {
+        "name":  "RAL 8025",
+        "gloss":  "S-Glänzend",
+        "color":  "#6C5649"
+    },
+    {
+        "name":  "RAL 8028",
+        "gloss":  "S-Glänzend",
+        "color":  "#443328"
+    },
+    {
+        "name":  "RAL 8028",
+        "gloss":  "Glatt",
+        "color":  "#443328"
+    },
+    {
+        "name":  "RAL 8028",
+        "gloss":  "Feinstruktur",
+        "color":  "#443328"
+    },
+    {
+        "name":  "RAL 8028",
+        "gloss":  "Glänzend",
+        "color":  "#443328"
+    },
+    {
+        "name":  "RAL 8028",
+        "gloss":  "Matt",
+        "color":  "#443328"
+    },
+    {
+        "name":  "RAL 8029",
+        "gloss":  "Matt",
+        "color":  "#78481E"
+    },
+    {
+        "name":  "RAL 8029",
+        "gloss":  "S-Glänzend",
+        "color":  "#78481E"
+    },
+    {
+        "name":  "RAL 8029",
+        "gloss":  "Glänzend",
+        "color":  "#78481E"
+    },
+    {
+        "name":  "RAL 8029",
+        "gloss":  "Feinstruktur",
+        "color":  "#78481E"
+    },
+    {
+        "name":  "RAL 8029",
+        "gloss":  "Glatt",
+        "color":  "#78481E"
+    },
+    {
+        "name":  "RAL 9001",
+        "gloss":  "Glänzend",
+        "color":  "#EFE7DB"
+    },
+    {
+        "name":  "RAL 9001",
+        "gloss":  "Matt",
+        "color":  "#EFE7DB"
+    },
+    {
+        "name":  "RAL 9001",
+        "gloss":  "Feinstruktur",
+        "color":  "#EFE7DB"
+    },
+    {
+        "name":  "RAL 9001",
+        "gloss":  "Glatt",
+        "color":  "#EFE7DB"
+    },
+    {
+        "name":  "RAL 9001",
+        "gloss":  "S-Glänzend",
+        "color":  "#EFE7DB"
+    },
+    {
+        "name":  "RAL 9002",
+        "gloss":  "Glatt",
+        "color":  "#D9D8D0"
+    },
+    {
+        "name":  "RAL 9002",
+        "gloss":  "Glänzend",
+        "color":  "#D9D8D0"
+    },
+    {
+        "name":  "RAL 9002",
+        "gloss":  "S-Glänzend",
+        "color":  "#D9D8D0"
+    },
+    {
+        "name":  "RAL 9002",
+        "gloss":  "Feinstruktur",
+        "color":  "#D9D8D0"
+    },
+    {
+        "name":  "RAL 9002",
+        "gloss":  "Matt",
+        "color":  "#D9D8D0"
+    },
+    {
+        "name":  "RAL 9003",
+        "gloss":  "Matt",
+        "color":  "#F3F5F5"
+    },
+    {
+        "name":  "RAL 9003",
+        "gloss":  "Glänzend",
+        "color":  "#F3F5F5"
+    },
+    {
+        "name":  "RAL 9003",
+        "gloss":  "Feinstruktur",
+        "color":  "#F3F5F5"
+    },
+    {
+        "name":  "RAL 9003",
+        "gloss":  "Glatt",
+        "color":  "#F3F5F5"
+    },
+    {
+        "name":  "RAL 9003",
+        "gloss":  "S-Glänzend",
+        "color":  "#F3F5F5"
+    },
+    {
+        "name":  "RAL 9004",
+        "gloss":  "Matt",
+        "color":  "#0E0D0E"
+    },
+    {
+        "name":  "RAL 9004",
+        "gloss":  "S-Glänzend",
+        "color":  "#0E0D0E"
+    },
+    {
+        "name":  "RAL 9004",
+        "gloss":  "Glatt",
+        "color":  "#0E0D0E"
+    },
+    {
+        "name":  "RAL 9004",
+        "gloss":  "Glänzend",
+        "color":  "#0E0D0E"
+    },
+    {
+        "name":  "RAL 9004",
+        "gloss":  "Feinstruktur",
+        "color":  "#0E0D0E"
+    },
+    {
+        "name":  "RAL 9005",
+        "gloss":  "Matt",
+        "color":  "#060707"
+    },
+    {
+        "name":  "RAL 9005",
+        "gloss":  "Glatt",
+        "color":  "#060707"
+    },
+    {
+        "name":  "RAL 9005",
+        "gloss":  "Glänzend",
+        "color":  "#060707"
+    },
+    {
+        "name":  "RAL 9005",
+        "gloss":  "S-Glänzend",
+        "color":  "#060707"
+    },
+    {
+        "name":  "RAL 9005",
+        "gloss":  "Feinstruktur",
+        "color":  "#060707"
+    },
+    {
+        "name":  "RAL 9006",
+        "gloss":  "Glänzend",
+        "color":  "#B9BDC5"
+    },
+    {
+        "name":  "RAL 9006",
+        "gloss":  "Glatt",
+        "color":  "#B9BDC5"
+    },
+    {
+        "name":  "RAL 9006",
+        "gloss":  "Matt",
+        "color":  "#B9BDC5"
+    },
+    {
+        "name":  "RAL 9006",
+        "gloss":  "Feinstruktur",
+        "color":  "#B9BDC5"
+    },
+    {
+        "name":  "RAL 9006",
+        "gloss":  "S-Glänzend",
+        "color":  "#B9BDC5"
+    },
+    {
+        "name":  "RAL 9007",
+        "gloss":  "S-Glänzend",
+        "color":  "#908D8C"
+    },
+    {
+        "name":  "RAL 9007",
+        "gloss":  "Glatt",
+        "color":  "#908D8C"
+    },
+    {
+        "name":  "RAL 9007",
+        "gloss":  "Glänzend",
+        "color":  "#908D8C"
+    },
+    {
+        "name":  "RAL 9007",
+        "gloss":  "Matt",
+        "color":  "#908D8C"
+    },
+    {
+        "name":  "RAL 9007",
+        "gloss":  "Feinstruktur",
+        "color":  "#908D8C"
+    },
+    {
+        "name":  "RAL 9010",
+        "gloss":  "Matt",
+        "color":  "#F8F5EE"
+    },
+    {
+        "name":  "RAL 9010",
+        "gloss":  "Glatt",
+        "color":  "#F8F5EE"
+    },
+    {
+        "name":  "RAL 9010",
+        "gloss":  "Feinstruktur",
+        "color":  "#F8F5EE"
+    },
+    {
+        "name":  "RAL 9010",
+        "gloss":  "Glänzend",
+        "color":  "#F8F5EE"
+    },
+    {
+        "name":  "RAL 9010",
+        "gloss":  "S-Glänzend",
+        "color":  "#F8F5EE"
+    },
+    {
+        "name":  "RAL 9011",
+        "gloss":  "Matt",
+        "color":  "#19191A"
+    },
+    {
+        "name":  "RAL 9011",
+        "gloss":  "Feinstruktur",
+        "color":  "#19191A"
+    },
+    {
+        "name":  "RAL 9011",
+        "gloss":  "S-Glänzend",
+        "color":  "#19191A"
+    },
+    {
+        "name":  "RAL 9011",
+        "gloss":  "Glänzend",
+        "color":  "#19191A"
+    },
+    {
+        "name":  "RAL 9011",
+        "gloss":  "Glatt",
+        "color":  "#19191A"
+    },
+    {
+        "name":  "RAL 9016",
+        "gloss":  "Matt",
+        "color":  "#F1F1ED"
+    },
+    {
+        "name":  "RAL 9016",
+        "gloss":  "Glatt",
+        "color":  "#F1F1ED"
+    },
+    {
+        "name":  "RAL 9016",
+        "gloss":  "S-Glänzend",
+        "color":  "#F1F1ED"
+    },
+    {
+        "name":  "RAL 9016",
+        "gloss":  "Feinstruktur",
+        "color":  "#F1F1ED"
+    },
+    {
+        "name":  "RAL 9016",
+        "gloss":  "Glänzend",
+        "color":  "#F1F1ED"
+    },
+    {
+        "name":  "RAL 9017",
+        "gloss":  "Matt",
+        "color":  "#070707"
+    },
+    {
+        "name":  "RAL 9017",
+        "gloss":  "S-Glänzend",
+        "color":  "#070707"
+    },
+    {
+        "name":  "RAL 9017",
+        "gloss":  "Feinstruktur",
+        "color":  "#070707"
+    },
+    {
+        "name":  "RAL 9017",
+        "gloss":  "Glänzend",
+        "color":  "#070707"
+    },
+    {
+        "name":  "RAL 9017",
+        "gloss":  "Glatt",
+        "color":  "#070707"
+    },
+    {
+        "name":  "RAL 9018",
+        "gloss":  "Matt",
+        "color":  "#C9CCC7"
+    },
+    {
+        "name":  "RAL 9018",
+        "gloss":  "Glänzend",
+        "color":  "#C9CCC7"
+    },
+    {
+        "name":  "RAL 9018",
+        "gloss":  "S-Glänzend",
+        "color":  "#C9CCC7"
+    },
+    {
+        "name":  "RAL 9018",
+        "gloss":  "Feinstruktur",
+        "color":  "#C9CCC7"
+    },
+    {
+        "name":  "RAL 9018",
+        "gloss":  "Glatt",
+        "color":  "#C9CCC7"
+    },
+    {
+        "name":  "RAL 9022",
+        "gloss":  "Feinstruktur",
+        "color":  "#818D81"
+    },
+    {
+        "name":  "RAL 9022",
+        "gloss":  "S-Glänzend",
+        "color":  "#818D81"
+    },
+    {
+        "name":  "RAL 9022",
+        "gloss":  "Glatt",
+        "color":  "#818D81"
+    },
+    {
+        "name":  "RAL 9022",
+        "gloss":  "Glänzend",
+        "color":  "#818D81"
+    },
+    {
+        "name":  "RAL 9022",
+        "gloss":  "Matt",
+        "color":  "#818D81"
+    },
+    {
+        "name":  "RAL 9023",
+        "gloss":  "S-Glänzend",
+        "color":  "#777976"
+    },
+    {
+        "name":  "RAL 9023",
+        "gloss":  "Glänzend",
+        "color":  "#777976"
+    },
+    {
+        "name":  "RAL 9023",
+        "gloss":  "Matt",
+        "color":  "#777976"
+    },
+    {
+        "name":  "RAL 9023",
+        "gloss":  "Feinstruktur",
+        "color":  "#777976"
+    },
+    {
+        "name":  "RAL 9023",
+        "gloss":  "Glatt",
+        "color":  "#777976"
+    }
+]
