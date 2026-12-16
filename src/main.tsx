@@ -8,7 +8,8 @@ import './index.css'
 const PUBLISHABLE_KEY = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY
 if (!PUBLISHABLE_KEY) throw new Error('VITE_CLERK_PUBLISHABLE_KEY fehlt in der .env-Datei.')
 
-const page = window.location.pathname === '/dashboard' ? <AdminDashboard /> : <App />
+const path = window.location.pathname.replace(/\/$/, '')
+const page = path === '/dashboard' ? <AdminDashboard /> : <App />
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>

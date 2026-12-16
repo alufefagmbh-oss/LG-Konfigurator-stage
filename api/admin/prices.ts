@@ -31,6 +31,10 @@ export default async function handler(request: VercelRequest, response: VercelRe
 
   if (request.method === 'PUT') {
     const body = (request.body ?? {}) as { settings?: unknown }
+    if (typeof body.settings !== 'object' || body.settings === null) {
+      response.status(400).json({ error: 'Preise fehlen oder sind ungültig.' })
+      return
+    }
     try {
       await savePriceSettings(body.settings as PriceSettings)
       response.status(200).json({ ok: true })

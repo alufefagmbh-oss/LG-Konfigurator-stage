@@ -72,7 +72,7 @@ export default function App() {
   const parsedWidth = parseDimension(width)
   const dimensionError = parsedWidth !== null && parsedHeight !== null ? frameError(parsedWidth, parsedHeight) : null
   const workOrderError = parsedHeight !== null && parsedWidth !== null && !dimensionError ? workOrderDetailsError(workOrderDetails, parsedHeight, parsedWidth, wireGrid) : null
-  const { calculation, calculationError, settings: prices } = useCalculation(
+  const { calculation, calculationError, stale: calculationStale, settings: prices } = useCalculation(
     parsedWidth, parsedHeight, wireGrid, surface, workOrderDetails.quantity, workOrderDetails.accessories, dimensionError,
   )
   const project: ProjectData = { model, width, height, wireGrid, surface, workOrderDetails, prices }
@@ -268,7 +268,7 @@ export default function App() {
               <span>Verkauf netto <strong>{calculation.net.toLocaleString('de-DE', { style: 'currency', currency: 'EUR' })}</strong></span>
               <span>Verkauf brutto <strong>{calculation.gross.toLocaleString('de-DE', { style: 'currency', currency: 'EUR' })}</strong></span>
             </div> : <p className="dimension-error" role="status">{calculationError}</p>}
-            <button type="button" className="export-button" disabled={!calculation} onClick={() => {
+            <button type="button" className="export-button" disabled={!calculation || calculationStale} onClick={() => {
               if (!calculation || parsedWidth === null || parsedHeight === null) return
               try {
                 if (!viewerRef.current) throw new Error('Die 3D-Vorschau ist noch nicht bereit.')
