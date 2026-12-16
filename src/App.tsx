@@ -14,9 +14,8 @@ import type { Surface } from './surface'
 import { WorkOrderFields } from './WorkOrderFields'
 import { newWorkOrderDetails, workOrderDetailsError } from './workOrderData'
 import { canPickOpen, isCancelled, openJson, readJsonFile, saveJson } from './fileActions'
-import { PriceDialog } from './PriceDialog'
-import { calculatePrice, newPriceSettings } from './pricing'
-import type { PriceCalculation } from './pricing'
+import { AuthCorner } from './AuthCorner'
+import { useCalculation } from './useCalculation'
 import { downloadPricingPdf } from './pricingPdf'
 import { parseProjectFile, projectFile } from './projectFile'
 import type { ProjectData } from './projectFile'
@@ -62,8 +61,6 @@ export default function App() {
   const [exporting, setExporting] = useState<'step' | 'dxf' | null>(null)
   const [creatingWorkOrder, setCreatingWorkOrder] = useState(false)
   const [workOrderDetails, setWorkOrderDetails] = useState(newWorkOrderDetails)
-  const [prices, setPrices] = useState(newPriceSettings)
-  const [priceDialog, setPriceDialog] = useState(false)
   const [projectMessage, setProjectMessage] = useState('')
   const projectHandle = useRef<FileSystemFileHandle | null>(null)
   const projectInput = useRef<HTMLInputElement>(null)
@@ -75,17 +72,14 @@ export default function App() {
   const parsedWidth = parseDimension(width)
   const dimensionError = parsedWidth !== null && parsedHeight !== null ? frameError(parsedWidth, parsedHeight) : null
   const workOrderError = parsedHeight !== null && parsedWidth !== null && !dimensionError ? workOrderDetailsError(workOrderDetails, parsedHeight, parsedWidth, wireGrid) : null
+  const { calculation, calculationError, settings: prices } = useCalculation(
+    parsedWidth, parsedHeight, wireGrid, surface, workOrderDetails.quantity, workOrderDetails.accessories, dimensionError,
+  )
   const project: ProjectData = { model, width, height, wireGrid, surface, workOrderDetails, prices }
-  const snapshot = JSON.stringify(project)
+  const editableFields = { model, width, height, wireGrid, surface, workOrderDetails }
+  const snapshot = JSON.stringify(editableFields)
   const [savedSnapshot, setSavedSnapshot] = useState(snapshot)
   const dirty = snapshot !== savedSnapshot
-  let calculation: PriceCalculation | null = null
-  let calculationError = ''
-  if (parsedWidth === null || parsedHeight === null || dimensionError) calculationError = dimensionError || 'Bitte gültige Maße eingeben.'
-  else {
-    try { calculation = calculatePrice(parsedWidth, parsedHeight, wireGrid, surface, Number(workOrderDetails.quantity), prices, workOrderDetails.accessories) }
-    catch (reason) { calculationError = reason instanceof Error ? reason.message : String(reason) }
-  }
 
   useEffect(() => () => { workerRef.current?.terminate() }, [])
   useEffect(() => () => { if (download) URL.revokeObjectURL(download) }, [download])
@@ -109,12 +103,16 @@ export default function App() {
     setWireGrid(loaded.wireGrid)
     setSurface(loaded.surface)
     setWorkOrderDetails(loaded.workOrderDetails)
-    setPrices(loaded.prices)
+    // loaded.prices is kept only for file-format compatibility; calculations
+    // always use the current prices from the backend, not a historical snapshot.
     const nextWidth = parseDimension(loaded.width)
     const nextHeight = parseDimension(loaded.height)
     if (nextWidth !== null && nextHeight !== null && !frameError(nextWidth, nextHeight)) setPreviewDimensions({ width: nextWidth, height: nextHeight })
     projectHandle.current = handle
-    setSavedSnapshot(JSON.stringify(loaded))
+    setSavedSnapshot(JSON.stringify({
+      model: loaded.model, width: loaded.width, height: loaded.height,
+      wireGrid: loaded.wireGrid, surface: loaded.surface, workOrderDetails: loaded.workOrderDetails,
+    }))
     setProjectMessage('Projekt geöffnet.')
   }
 
@@ -265,7 +263,6 @@ export default function App() {
         <details className="config-section" name="konfiguration">
           <summary className="section-heading"><span className="section-index">06</span><h2>Kalkulation</h2></summary>
           <div className="field-stack calculation-fields">
-            <button type="button" className="export-button" onClick={() => setPriceDialog(true)}>Preise konfigurieren</button>
             {calculation ? <div className="calculation-summary">
               <span>Selbstkosten <strong>{calculation.subtotal.toLocaleString('de-DE', { style: 'currency', currency: 'EUR' })}</strong></span>
               <span>Verkauf netto <strong>{calculation.net.toLocaleString('de-DE', { style: 'currency', currency: 'EUR' })}</strong></span>
@@ -313,6 +310,7 @@ export default function App() {
           <p className="field-note">Der Werkauftrag ist noch nicht zur Fertigung freigegeben. Bei großen Höhen kann die CAD-Berechnung mehrere Minuten dauern.</p>
         </details>
         <div className="panel-footer"><span>LÜFTUNGSGITTERKONFIGURATOR</span><span>V 0.1</span></div>
+        <AuthCorner />
       </aside>
       <section className="workspace">
         <header className="workspace-header">
@@ -353,7 +351,6 @@ export default function App() {
           </div>
         </div>
       </section>
-      {priceDialog && <PriceDialog initial={prices} onClose={(next) => { if (next) setPrices(next); setPriceDialog(false) }} />}
     </main>
   )
 }
