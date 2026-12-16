@@ -1,6 +1,9 @@
-import { Show, SignInButton, UserButton } from '@clerk/react'
+import { Show, SignInButton, UserButton, useUser } from '@clerk/react'
 
 export function AuthCorner() {
+  const { user } = useUser()
+  const role = (user?.publicMetadata as Record<string, unknown> | undefined)?.role
+  const isAdmin = role === 'admin'
   return (
     <div className="auth-corner">
       <Show when="signed-out">
@@ -10,6 +13,7 @@ export function AuthCorner() {
       </Show>
       <Show when="signed-in">
         <UserButton />
+        {isAdmin && <a className="export-button" href="/dashboard">Dashboard</a>}
       </Show>
     </div>
   )

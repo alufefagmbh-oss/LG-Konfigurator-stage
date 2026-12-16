@@ -50,7 +50,12 @@ Node.js und npm werden benötigt:
 
 ```sh
 npm install
+cp .env.example .env   # Clerk- und Supabase-Werte eintragen
 npm run dev
 ```
 
+`npm run dev` startet nur das Vite-Frontend; `/api/*` ist dabei nicht erreichbar. Für die vollständige App inklusive Backend lokal `vercel dev` verwenden (benötigt die Vercel CLI und die Werte aus `.env`).
+
 Mit `npm test` werden die Tests ausgeführt; `npm run build` erstellt den Produktions-Build. Die Gestaltung orientiert sich an [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md).
+
+Preise werden in Supabase gespeichert und nur von Nutzern mit `publicMetadata.role === "admin"` (Clerk) über `/dashboard` gepflegt; die Migration dafür liegt in `supabase/migrations/0001_price_settings.sql`.
